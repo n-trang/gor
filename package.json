@@ -1,0 +1,15 @@
+{
+  "name": "harry-styles-live-archive",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/stage-ui-data.mjs && vite",
+    "build": "tsc -b && node scripts/stage-ui-data.mjs && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
