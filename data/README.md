@@ -90,18 +90,14 @@ Completed with input: {
   ]
 }
 
-The structure is simple enough to explain as a chain: source data → staging → app loading → rendering → styling, with temporary UI trimming layered on top.## Product overview
+The structure is simple enough to explain as a chain: source data → staging → app loading → rendering → styling.
+
+## Product overview
 
 This is a small, browser-based archive for Harry Styles concerts.
 
-Users can:
-
-- Filter concerts by year
-- Browse concerts in a list
-- Pick a random concert
-- Inspect a concert’s setlist
-- Follow source, photo, and video links
-- Temporarily hide interface sections using **Trim UI**
+The home page offers a random concert picker. The secondary archive lets users
+browse concerts by year, inspect setlists, and open YouTube searches.
 
 It is currently a **proof of concept**, not a customer-facing production application.
 
@@ -182,7 +178,6 @@ The secondary archive page contains:
 - A year-filter and concert list panel
 - A selected-concert detail panel and setlist
 - Per-song YouTube search links
-- A Trim UI control
 
 ---
 
@@ -213,32 +208,13 @@ When a user selects another year or concert, the app updates the relevant page a
 - Desktop and mobile layouts
 - Concert cards
 - Setlist rows
-- Media rows
-- Trim UI controls
 - Responsive behavior
 
 The layout uses CSS Grid for the main two-panel workspace and CSS media queries to stack it on smaller screens.
 
 ---
 
-## 7. Trim UI feature
-
-The **Trim UI** feature is a product-experiment tool rather than part of the archive data.
-
-It:
-
-- Marks removable interface elements with `data-ui-block`
-- Highlights elements in selection mode
-- Hides a clicked element
-- Supports Undo and Reset
-- Saves choices in browser `localStorage`
-- Restores those choices on the next visit
-
-This means the trimming choices are personal to the current browser and do not modify the source code or affect other users.
-
----
-
-## 8. Build process
+## 7. Build process
 
 Vite is the development server and production bundler.
 

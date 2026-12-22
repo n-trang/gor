@@ -240,13 +240,12 @@ const app = document.querySelector<HTMLDivElement>("#app");
 if (!app) throw new Error("App root element was not found.");
 
 app.innerHTML = `
-  <header class="topbar" data-ui-block="topbar">
+  <header class="topbar">
     <a class="brand" href="./" aria-label="Back to random concert picker">HS <span>/</span> LIVE</a>
-    <button id="trim-ui-button" class="topbar-note trim-ui-button" type="button">Trim UI</button>
   </header>
   <main class="page">
     <section class="workspace" aria-label="Concert archive">
-      <aside class="browse-panel" data-ui-block="browse-panel">
+      <aside class="browse-panel">
         <div class="panel-heading">
           <div>
             <p class="eyebrow">Browse shows</p>
@@ -256,7 +255,7 @@ app.innerHTML = `
         </div>
         <p class="year-label">Filter concerts by year</p>
         <div class="year-filters" id="year-filters" role="group" aria-label="Filter concerts by year"></div>
-        <div class="random-control" data-ui-block="random-control">
+        <div class="random-control">
           <button id="random-concert" class="button button-secondary" type="button">
             Pick a random concert
           </button>
@@ -265,12 +264,12 @@ app.innerHTML = `
         <p id="random-status" class="random-status" role="status" aria-live="polite"></p>
         <div class="concert-list" id="concert-list" role="list"></div>
       </aside>
-      <section class="detail-panel" id="concert-detail" data-ui-block="detail-panel" aria-live="polite">
+      <section class="detail-panel" id="concert-detail" aria-live="polite">
         <p class="loading">Loading concert details…</p>
       </section>
     </section>
   </main>
-  <footer class="footer" data-ui-block="footer">
+  <footer class="footer">
     <span>Setlist records are sourced from setlist.fm.</span>
     <span>YouTube searches open on YouTube.</span>
   </footer>
@@ -282,92 +281,6 @@ const concertDetail = document.querySelector<HTMLElement>("#concert-detail");
 const resultCount = document.querySelector<HTMLSpanElement>("#result-count");
 const randomButton = document.querySelector<HTMLButtonElement>("#random-concert");
 const randomStatus = document.querySelector<HTMLParagraphElement>("#random-status");
-
-const UI_TRIM_STORAGE_KEY = "hs-live-hidden-ui";
-
-let trimmingUi = false;
-let hiddenUiKeys = new Set<string>(
-  JSON.parse(localStorage.getItem(UI_TRIM_STORAGE_KEY) ?? "[]") as string[],
-);
-let trimHistory: string[] = [];
-
-function saveHiddenUi() {
-  localStorage.setItem(UI_TRIM_STORAGE_KEY, JSON.stringify([...hiddenUiKeys]));
-  const count = document.querySelector<HTMLElement>("#trim-count");
-  if (count) count.textContent = `${hiddenUiKeys.size} hidden`;
-}
-
-function applyHiddenUi() {
-  document.querySelectorAll<HTMLElement>("[data-ui-block]").forEach((node) => {
-    const key = node.dataset.uiBlock;
-    node.classList.toggle("ui-hidden", Boolean(key && hiddenUiKeys.has(key)));
-  });
-  saveHiddenUi();
-}
-
-function setTrimmingUi(active: boolean) {
-  trimmingUi = active;
-  document.body.classList.toggle("ui-trimming", active);
-  const toolbar = document.querySelector<HTMLElement>("#ui-trim-toolbar");
-  const button = document.querySelector<HTMLButtonElement>("#trim-ui-button");
-  if (toolbar) toolbar.hidden = !active;
-  if (button) button.textContent = active ? "Selecting…" : "Trim UI";
-}
-
-function setupUiTrimmer() {
-  const toolbar = element("aside", "ui-trim-toolbar");
-  toolbar.id = "ui-trim-toolbar";
-  toolbar.hidden = true;
-  toolbar.setAttribute("aria-label", "UI trim controls");
-  toolbar.innerHTML = `
-    <span class="trim-title">Select elements to hide</span>
-    <span id="trim-count" class="trim-count"></span>
-    <button id="trim-undo" class="trim-action" type="button">Undo</button>
-    <button id="trim-reset" class="trim-action" type="button">Reset</button>
-    <button id="trim-done" class="trim-action trim-done" type="button">Done</button>
-  `;
-  document.body.append(toolbar);
-
-  document.querySelector<HTMLButtonElement>("#trim-ui-button")?.addEventListener("click", () => {
-    setTrimmingUi(!trimmingUi);
-  });
-  toolbar.querySelector<HTMLButtonElement>("#trim-done")?.addEventListener("click", () => {
-    setTrimmingUi(false);
-  });
-  toolbar.querySelector<HTMLButtonElement>("#trim-reset")?.addEventListener("click", () => {
-    hiddenUiKeys.clear();
-    trimHistory = [];
-    applyHiddenUi();
-  });
-  toolbar.querySelector<HTMLButtonElement>("#trim-undo")?.addEventListener("click", () => {
-    const key = trimHistory.pop();
-    if (!key) return;
-    hiddenUiKeys.delete(key);
-    applyHiddenUi();
-  });
-
-  document.addEventListener("click", (event) => {
-    if (!trimmingUi) return;
-    const target = event.target as HTMLElement | null;
-    if (!target || target.closest("#ui-trim-toolbar")) return;
-    const block = target.closest<HTMLElement>("[data-ui-block]");
-    if (!block?.dataset.uiBlock) return;
-    event.preventDefault();
-    event.stopPropagation();
-    const key = block.dataset.uiBlock;
-    hiddenUiKeys.add(key);
-    trimHistory.push(key);
-    applyHiddenUi();
-  }, true);
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && trimmingUi) setTrimmingUi(false);
-  });
-
-  const observer = new MutationObserver(applyHiddenUi);
-  if (app) observer.observe(app, { childList: true, subtree: true });
-  applyHiddenUi();
-}
 
 let concerts: Concert[] = [];
 let searchesByConcert = new Map<string, SearchLinks>();
@@ -385,8 +298,6 @@ function getFilteredConcerts(): Concert[] {
 
 function renderYearFilters() {
   if (!yearFilters) return;
-  yearFilters.dataset.uiBlock = "year-filters";
-
   const counts = new Map<string, number>();
   for (const concert of concerts) {
     const year = concert.eventDate.slice(-4);
@@ -431,7 +342,6 @@ function renderList(filtered: Concert[]) {
 
   for (const concert of filtered) {
     const button = element("button", "concert-row");
-    button.dataset.uiBlock = "concert-row";
     button.type = "button";
     button.setAttribute("role", "listitem");
     button.setAttribute("aria-pressed", String(concert.id === selectedId));
@@ -461,7 +371,6 @@ function renderList(filtered: Concert[]) {
 
 function renderSetlist(concert: Concert, searchLinks: SearchLinks | undefined) {
   const section = element("section", "setlist-section");
-  section.dataset.uiBlock = "setlist";
   const heading = element("div", "section-label");
   heading.append(
     element("h3", "", "Setlist"),
@@ -480,7 +389,6 @@ function renderSetlist(concert: Concert, searchLinks: SearchLinks | undefined) {
 
   concert.sets.forEach((set, setIndex) => {
     const group = element("section", "song-set");
-    group.dataset.uiBlock = "song-set";
     const setTitle = set.encore
       ? `Encore ${set.encore}`
       : set.name || `Set ${setIndex + 1}`;
@@ -489,7 +397,6 @@ function renderSetlist(concert: Concert, searchLinks: SearchLinks | undefined) {
     const list = element("ol", "song-list");
     set.songs.forEach((song, songIndex) => {
       const item = element("li", "song-row");
-      item.dataset.uiBlock = "song-row";
       item.append(element("span", "song-number", String(songIndex + 1).padStart(2, "0")));
 
       const songDetails = element("div", "song-details");
@@ -526,7 +433,6 @@ function renderDetail(concert: Concert | undefined) {
   }
 
   const header = element("header", "detail-header");
-  header.dataset.uiBlock = "detail-header";
   header.append(
     element("p", "eyebrow", [concert.tour, formatDate(concert.eventDate)].filter(Boolean).join(" · ")),
     element("h2", "", concert.venue || "Venue not listed"),
@@ -617,5 +523,4 @@ async function main() {
   render();
 }
 
-setupUiTrimmer();
 main().catch(renderError);
