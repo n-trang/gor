@@ -29,20 +29,7 @@ type Concert = {
   sets: SongSet[];
 };
 
-type MediaLink = {
-  title: string;
-  type: string;
-  url: string;
-  platform: string;
-};
-
-type MediaRecord = {
-  media: MediaLink[];
-  photoGalleries: MediaLink[];
-};
-
 type SearchLinks = {
-  photos: string;
   performanceSearches: Map<string, string>;
 };
 
@@ -179,9 +166,8 @@ function parseDiscovery(value: unknown): Map<string, SearchLinks> {
   const links = new Map<string, SearchLinks>();
   for (const raw of root.concerts) {
     const concert = asRecord(raw);
-    const searches = asRecord(concert?.searches);
     const id = stringValue(concert?.setlistId);
-    if (!id || !searches) continue;
+    if (!id) continue;
 
     const performanceSearches = new Map<string, string>();
     if (Array.isArray(concert?.performanceSearches)) {
@@ -202,49 +188,9 @@ function parseDiscovery(value: unknown): Map<string, SearchLinks> {
       }
     }
 
-    links.set(id, {
-      photos: stringValue(searches.photos),
-      performanceSearches,
-    });
+    links.set(id, { performanceSearches });
   }
   return links;
-}
-
-function parseMediaCatalog(value: unknown): Map<string, MediaRecord> {
-  const root = asRecord(value);
-  if (!Array.isArray(root?.concerts)) {
-    throw new Error("The curated media data has an unexpected format.");
-  }
-
-  const records = new Map<string, MediaRecord>();
-  for (const raw of root.concerts) {
-    const concert = asRecord(raw);
-    const id = stringValue(concert?.setlistId);
-    if (!concert || !id) continue;
-
-    const parseLinks = (value: unknown): MediaLink[] =>
-      Array.isArray(value)
-        ? value.flatMap((item) => {
-            const link = asRecord(item);
-            const url = safeExternalUrl(stringValue(link?.url));
-            if (!link || !url) return [];
-            return [
-              {
-                title: stringValue(link.title) || "Untitled media",
-                type: stringValue(link.type) || "unverified",
-                url,
-                platform: stringValue(link.platform),
-              },
-            ];
-          })
-        : [];
-
-    records.set(id, {
-      media: parseLinks(concert.media),
-      photoGalleries: parseLinks(concert.photoGalleries),
-    });
-  }
-  return records;
 }
 
 function validateSetlistData(value: unknown) {
@@ -294,30 +240,13 @@ const app = document.querySelector<HTMLDivElement>("#app");
 if (!app) throw new Error("App root element was not found.");
 
 app.innerHTML = `
-  <header class="topbar">
+  <header class="topbar" data-ui-block="topbar">
     <a class="brand" href="#" aria-label="Harry Styles concert archive home">HS <span>/</span> LIVE</a>
-    <span class="topbar-note">DATA PROOF OF CONCEPT</span>
+    <button id="trim-ui-button" class="topbar-note trim-ui-button" type="button">Trim UI</button>
   </header>
   <main class="page">
-    <section class="intro">
-      <div>
-        <p class="eyebrow">A fan-made concert archive</p>
-        <h1>Harry Styles <em>live</em></h1>
-        <p class="intro-copy">Search every imported show, inspect setlists, and follow media back to its source.</p>
-      </div>
-      <div class="archive-total" id="archive-total">Loading…</div>
-    </section>
-
-    <section class="data-check" aria-labelledby="data-check-title">
-      <div class="section-label">
-        <h2 id="data-check-title">Data check</h2>
-        <span id="fetched-at"></span>
-      </div>
-      <div class="checks" id="data-checks"></div>
-    </section>
-
     <section class="workspace" aria-label="Concert archive">
-      <aside class="browse-panel">
+      <aside class="browse-panel" data-ui-block="browse-panel">
         <div class="panel-heading">
           <div>
             <p class="eyebrow">Browse shows</p>
@@ -325,11 +254,9 @@ app.innerHTML = `
           </div>
           <span class="result-count" id="result-count"></span>
         </div>
-        <label class="search-label" for="concert-search">Search venue, city, tour, or song</label>
-        <input id="concert-search" type="search" placeholder="Try “Sydney” or “Aperture”" autocomplete="off" />
         <p class="year-label">Filter concerts by year</p>
         <div class="year-filters" id="year-filters" role="group" aria-label="Filter concerts by year"></div>
-        <div class="random-control">
+        <div class="random-control" data-ui-block="random-control">
           <button id="random-concert" class="button button-secondary" type="button">
             Pick a random concert
           </button>
@@ -338,59 +265,127 @@ app.innerHTML = `
         <p id="random-status" class="random-status" role="status" aria-live="polite"></p>
         <div class="concert-list" id="concert-list" role="list"></div>
       </aside>
-      <section class="detail-panel" id="concert-detail" aria-live="polite">
+      <section class="detail-panel" id="concert-detail" data-ui-block="detail-panel" aria-live="polite">
         <p class="loading">Loading concert details…</p>
       </section>
     </section>
   </main>
-  <footer class="footer">
+  <footer class="footer" data-ui-block="footer">
     <span>Setlist records are sourced from setlist.fm.</span>
     <span>Videos and photos remain on their original platforms.</span>
   </footer>
 `;
 
-const searchInput = document.querySelector<HTMLInputElement>("#concert-search");
 const yearFilters = document.querySelector<HTMLDivElement>("#year-filters");
 const concertList = document.querySelector<HTMLDivElement>("#concert-list");
 const concertDetail = document.querySelector<HTMLElement>("#concert-detail");
 const resultCount = document.querySelector<HTMLSpanElement>("#result-count");
 const randomButton = document.querySelector<HTMLButtonElement>("#random-concert");
 const randomStatus = document.querySelector<HTMLParagraphElement>("#random-status");
-const archiveTotal = document.querySelector<HTMLDivElement>("#archive-total");
-const dataChecks = document.querySelector<HTMLDivElement>("#data-checks");
-const fetchedAt = document.querySelector<HTMLSpanElement>("#fetched-at");
+
+const UI_TRIM_STORAGE_KEY = "hs-live-hidden-ui";
+
+let trimmingUi = false;
+let hiddenUiKeys = new Set<string>(
+  JSON.parse(localStorage.getItem(UI_TRIM_STORAGE_KEY) ?? "[]") as string[],
+);
+let trimHistory: string[] = [];
+
+function saveHiddenUi() {
+  localStorage.setItem(UI_TRIM_STORAGE_KEY, JSON.stringify([...hiddenUiKeys]));
+  const count = document.querySelector<HTMLElement>("#trim-count");
+  if (count) count.textContent = `${hiddenUiKeys.size} hidden`;
+}
+
+function applyHiddenUi() {
+  document.querySelectorAll<HTMLElement>("[data-ui-block]").forEach((node) => {
+    const key = node.dataset.uiBlock;
+    node.classList.toggle("ui-hidden", Boolean(key && hiddenUiKeys.has(key)));
+  });
+  saveHiddenUi();
+}
+
+function setTrimmingUi(active: boolean) {
+  trimmingUi = active;
+  document.body.classList.toggle("ui-trimming", active);
+  const toolbar = document.querySelector<HTMLElement>("#ui-trim-toolbar");
+  const button = document.querySelector<HTMLButtonElement>("#trim-ui-button");
+  if (toolbar) toolbar.hidden = !active;
+  if (button) button.textContent = active ? "Selecting…" : "Trim UI";
+}
+
+function setupUiTrimmer() {
+  const toolbar = element("aside", "ui-trim-toolbar");
+  toolbar.id = "ui-trim-toolbar";
+  toolbar.hidden = true;
+  toolbar.setAttribute("aria-label", "UI trim controls");
+  toolbar.innerHTML = `
+    <span class="trim-title">Select elements to hide</span>
+    <span id="trim-count" class="trim-count"></span>
+    <button id="trim-undo" class="trim-action" type="button">Undo</button>
+    <button id="trim-reset" class="trim-action" type="button">Reset</button>
+    <button id="trim-done" class="trim-action trim-done" type="button">Done</button>
+  `;
+  document.body.append(toolbar);
+
+  document.querySelector<HTMLButtonElement>("#trim-ui-button")?.addEventListener("click", () => {
+    setTrimmingUi(!trimmingUi);
+  });
+  toolbar.querySelector<HTMLButtonElement>("#trim-done")?.addEventListener("click", () => {
+    setTrimmingUi(false);
+  });
+  toolbar.querySelector<HTMLButtonElement>("#trim-reset")?.addEventListener("click", () => {
+    hiddenUiKeys.clear();
+    trimHistory = [];
+    applyHiddenUi();
+  });
+  toolbar.querySelector<HTMLButtonElement>("#trim-undo")?.addEventListener("click", () => {
+    const key = trimHistory.pop();
+    if (!key) return;
+    hiddenUiKeys.delete(key);
+    applyHiddenUi();
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!trimmingUi) return;
+    const target = event.target as HTMLElement | null;
+    if (!target || target.closest("#ui-trim-toolbar")) return;
+    const block = target.closest<HTMLElement>("[data-ui-block]");
+    if (!block?.dataset.uiBlock) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const key = block.dataset.uiBlock;
+    hiddenUiKeys.add(key);
+    trimHistory.push(key);
+    applyHiddenUi();
+  }, true);
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && trimmingUi) setTrimmingUi(false);
+  });
+
+  const observer = new MutationObserver(applyHiddenUi);
+  if (app) observer.observe(app, { childList: true, subtree: true });
+  applyHiddenUi();
+}
 
 let concerts: Concert[] = [];
-let mediaByConcert = new Map<string, MediaRecord>();
 let searchesByConcert = new Map<string, SearchLinks>();
 let selectedId = "";
 let selectedYear = "all";
 let apiTotal = 0;
 
 function getFilteredConcerts(): Concert[] {
-  const query = searchInput?.value.trim().toLowerCase() ?? "";
   return concerts.filter((concert) => {
-    const fields = [
-      concert.eventDate,
-      concert.venue,
-      concert.city,
-      concert.state,
-      concert.country,
-      concert.tour,
-      ...concert.sets.flatMap((set) => [
-        set.name,
-        ...set.songs.map((song) => song.name),
-      ]),
-    ];
-    const matchesQuery = fields.join(" ").toLowerCase().includes(query);
     const matchesYear =
       selectedYear === "all" || concert.eventDate.endsWith(`-${selectedYear}`);
-    return matchesQuery && matchesYear;
+    return matchesYear;
   });
 }
 
 function renderYearFilters() {
   if (!yearFilters) return;
+  yearFilters.dataset.uiBlock = "year-filters";
 
   const counts = new Map<string, number>();
   for (const concert of concerts) {
@@ -436,6 +431,7 @@ function renderList(filtered: Concert[]) {
 
   for (const concert of filtered) {
     const button = element("button", "concert-row");
+    button.dataset.uiBlock = "concert-row";
     button.type = "button";
     button.setAttribute("role", "listitem");
     button.setAttribute("aria-pressed", String(concert.id === selectedId));
@@ -465,6 +461,7 @@ function renderList(filtered: Concert[]) {
 
 function renderSetlist(concert: Concert, searchLinks: SearchLinks | undefined) {
   const section = element("section", "setlist-section");
+  section.dataset.uiBlock = "setlist";
   const heading = element("div", "section-label");
   heading.append(
     element("h3", "", "Setlist"),
@@ -483,6 +480,7 @@ function renderSetlist(concert: Concert, searchLinks: SearchLinks | undefined) {
 
   concert.sets.forEach((set, setIndex) => {
     const group = element("section", "song-set");
+    group.dataset.uiBlock = "song-set";
     const setTitle = set.encore
       ? `Encore ${set.encore}`
       : set.name || `Set ${setIndex + 1}`;
@@ -491,6 +489,7 @@ function renderSetlist(concert: Concert, searchLinks: SearchLinks | undefined) {
     const list = element("ol", "song-list");
     set.songs.forEach((song, songIndex) => {
       const item = element("li", "song-row");
+      item.dataset.uiBlock = "song-row";
       item.append(element("span", "song-number", String(songIndex + 1).padStart(2, "0")));
 
       const songDetails = element("div", "song-details");
@@ -517,72 +516,17 @@ function renderSetlist(concert: Concert, searchLinks: SearchLinks | undefined) {
   return section;
 }
 
-function renderMedia(concert: Concert) {
-  const section = element("section", "media-section");
-  const title = element("div", "section-label");
-  title.append(element("h3", "", "Media links"));
-  section.append(title);
-
-  const searchLinks = searchesByConcert.get(concert.id);
-  const searchActions = element("div", "search-actions");
-  const photoSearch = searchLinks
-    ? externalLink("Search photos ↗", searchLinks.photos, "button button-secondary")
-    : null;
-  if (photoSearch) searchActions.append(photoSearch);
-  if (searchActions.childElementCount > 0) section.append(searchActions);
-  if (searchLinks?.performanceSearches.size) {
-    section.append(
-      element(
-        "p",
-        "media-note",
-        "YouTube searches are attached to each song in the setlist above.",
-      ),
-    );
-  }
-
-  const mediaRecord = mediaByConcert.get(concert.id);
-  const videos = mediaRecord?.media ?? [];
-  const galleries = mediaRecord?.photoGalleries ?? [];
-
-  if (videos.length === 0 && galleries.length === 0) {
-    section.append(element("p", "empty-message", "No direct media links are curated for this show yet."));
-    return section;
-  }
-
-  const links = element("ul", "media-list");
-  for (const media of [...videos, ...galleries]) {
-    const item = element("li", "media-item");
-    const details = element("div", "media-item-details");
-    details.append(
-      element("strong", "media-title", media.title),
-      element("span", "media-meta", `${media.platform} · ${media.type.replaceAll("_", " ")}`),
-    );
-    item.append(details);
-    const link = externalLink("Open source ↗", media.url);
-    if (link) item.append(link);
-    links.append(item);
-  }
-  section.append(links);
-  section.append(
-    element(
-      "p",
-      "media-note",
-      "Links open the original platform. Recordings are not downloaded or hosted here.",
-    ),
-  );
-  return section;
-}
-
 function renderDetail(concert: Concert | undefined) {
   if (!concertDetail) return;
   concertDetail.replaceChildren();
 
   if (!concert) {
-    concertDetail.append(element("p", "empty-message", "Choose a concert to inspect its setlist and media links."));
+    concertDetail.append(element("p", "empty-message", "Choose a concert to inspect its setlist."));
     return;
   }
 
   const header = element("header", "detail-header");
+  header.dataset.uiBlock = "detail-header";
   header.append(
     element("p", "eyebrow", [concert.tour, formatDate(concert.eventDate)].filter(Boolean).join(" · ")),
     element("h2", "", concert.venue || "Venue not listed"),
@@ -607,7 +551,6 @@ function renderDetail(concert: Concert | undefined) {
   concertDetail.append(
     header,
     renderSetlist(concert, searchesByConcert.get(concert.id)),
-    renderMedia(concert),
   );
 }
 
@@ -638,34 +581,6 @@ function pickRandomConcert() {
   concertDetail?.scrollIntoView({ block: "start" });
 }
 
-function renderDataChecks(fetchedAtValue: string, unnamedSongEntries: number) {
-  if (!dataChecks || !fetchedAt) return;
-  const uniqueIds = new Set(concerts.map((concert) => concert.id)).size;
-  const missingDates = concerts.filter((concert) => !concert.eventDate).length;
-  const missingVenueOrCity = concerts.filter((concert) => !concert.venue || !concert.city).length;
-  const emptySetlists = concerts.filter(
-    (concert) => concert.sets.reduce((sum, set) => sum + set.songs.length, 0) === 0,
-  ).length;
-
-  dataChecks.replaceChildren();
-  const checks = [
-    `${concerts.length} loaded / ${apiTotal} reported`,
-    `${uniqueIds} unique concert IDs`,
-    `${missingDates} missing dates`,
-    `${missingVenueOrCity} missing venue or city`,
-    `${emptySetlists} empty setlists`,
-    `${unnamedSongEntries} unnamed song entries`,
-  ];
-  for (const check of checks) {
-    dataChecks.append(element("span", "check-chip", check));
-  }
-
-  const date = new Date(fetchedAtValue);
-  fetchedAt.textContent = Number.isNaN(date.getTime())
-    ? "Fetch date unavailable"
-    : `Fetched ${new Intl.DateTimeFormat("en-GB", { dateStyle: "medium" }).format(date)}`;
-}
-
 function renderError(error: unknown) {
   if (!app) return;
   const message = error instanceof Error ? error.message : String(error);
@@ -680,28 +595,24 @@ function renderError(error: unknown) {
 }
 
 async function main() {
-  const [rawDataset, rawDiscovery, rawMedia] = await Promise.all([
+  const [rawDataset, rawDiscovery] = await Promise.all([
     fetchJson(`${import.meta.env.BASE_URL}data/harry-styles-setlists.json`),
     fetchJson(`${import.meta.env.BASE_URL}data/harry-styles-media-discovery.json`),
-    fetchJson(`${import.meta.env.BASE_URL}data/harry-styles-media.json`),
   ]);
   const dataset = validateSetlistData(rawDataset);
   concerts = dataset.concerts;
   apiTotal = dataset.total;
   searchesByConcert = parseDiscovery(rawDiscovery);
-  mediaByConcert = parseMediaCatalog(rawMedia);
 
   if (concerts.length !== apiTotal) {
     throw new Error(`Loaded ${concerts.length} setlists, but the API dataset reports ${apiTotal}.`);
   }
 
   selectedId = concerts[0]?.id ?? "";
-  if (archiveTotal) archiveTotal.textContent = `${concerts.length} shows`;
   renderYearFilters();
-  renderDataChecks(dataset.fetchedAt, dataset.unnamedSongEntries);
-  searchInput?.addEventListener("input", render);
   randomButton?.addEventListener("click", pickRandomConcert);
   render();
 }
 
+setupUiTrimmer();
 main().catch(renderError);

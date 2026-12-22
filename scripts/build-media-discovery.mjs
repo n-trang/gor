@@ -3,7 +3,6 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   buildYouTubeSearchQuery,
-  formatSetlistDate,
   YOUTUBE_SEARCH_QUERY_TEMPLATE,
 } from "./youtube-search-query.mjs";
 
@@ -11,11 +10,8 @@ const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const inputPath = resolve(projectRoot, "data/harry-styles-setlists.json");
 const outputPath = resolve(projectRoot, "data/harry-styles-media-discovery.json");
 
-function createSearchUrl(baseUrl, query, queryParam = "q", extraParams = {}) {
+function createSearchUrl(baseUrl, query, queryParam = "q") {
   const url = new URL(baseUrl);
-  for (const [key, value] of Object.entries(extraParams)) {
-    url.searchParams.set(key, value);
-  }
   url.searchParams.set(queryParam, query);
   return url.toString();
 }
@@ -33,8 +29,6 @@ async function main() {
     const city = setlist.venue?.city?.name ?? "";
     const state = setlist.venue?.city?.state ?? "";
     const country = setlist.venue?.city?.country?.name ?? "";
-    const date = formatSetlistDate(setlist.eventDate ?? "");
-    const terms = ["Harry Styles", venue, city, country, date].filter(Boolean);
     const rawSets = Array.isArray(setlist.sets?.set) ? setlist.sets.set : [];
     const performanceSearches = rawSets.flatMap((set, setIndex) => {
       const songs = Array.isArray(set?.song) ? set.song : [];
@@ -80,14 +74,6 @@ async function main() {
       city,
       country,
       setlistUrl: setlist.url ?? null,
-      searches: {
-        photos: createSearchUrl(
-          "https://www.google.com/search",
-          [...terms, "concert photos"].join(" "),
-          "q",
-          { tbm: "isch" },
-        ),
-      },
       performanceSearches,
     };
   });
@@ -141,7 +127,7 @@ async function main() {
   await writeFile(temporaryPath, `${JSON.stringify(dataset, null, 2)}\n`, "utf8");
   await rename(temporaryPath, outputPath);
   console.log(
-    `Created per-song YouTube and per-concert photo discovery links for ${concerts.length} concerts.`,
+    `Created per-song YouTube discovery links for ${concerts.length} concerts.`,
   );
 }
 

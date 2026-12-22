@@ -1,16 +1,19 @@
 :root {
   font-family: Arial, Helvetica, sans-serif;
-  color: #24231f;
-  background: #f5f3ed;
+  color: var(--ink);
+  background: var(--background);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  --paper: #fffefa;
-  --ink: #24231f;
-  --muted: #716f68;
-  --line: #dedbd3;
-  --accent: #d65b39;
-  --soft: #eeece4;
+  --paper: #fffdf8;
+  --background: #f7f5ef;
+  --ink: #20312c;
+  --muted: #69776f;
+  --line: #d8ded9;
+  --accent: #c8795b;
+  --primary: #2f5d50;
+  --primary-dark: #1f4037;
+  --soft: #e7efea;
 }
 
 * {
@@ -50,7 +53,7 @@ select {
 }
 
 .brand span {
-  color: var(--accent);
+  color: var(--primary);
 }
 
 .topbar-note,
@@ -75,62 +78,15 @@ select {
   margin: 0 auto;
 }
 
-.intro {
-  display: flex;
-  min-height: 195px;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 32px 0;
-}
-
 .eyebrow {
   margin: 0 0 10px;
 }
 
-h1,
 h2,
 h3,
 h4,
 p {
   margin-top: 0;
-}
-
-h1 {
-  margin-bottom: 8px;
-  font-size: clamp(38px, 6vw, 64px);
-  letter-spacing: -0.07em;
-  line-height: 1;
-}
-
-h1 em {
-  color: var(--accent);
-  font-family: Georgia, serif;
-  font-weight: 400;
-}
-
-.intro-copy {
-  max-width: 530px;
-  margin: 0;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.archive-total {
-  flex: 0 0 auto;
-  padding: 11px 14px;
-  border: 1px solid var(--line);
-  background: var(--paper);
-  font-family: "Courier New", monospace;
-  font-size: 12px;
-}
-
-.data-check {
-  margin-bottom: 18px;
-  padding: 17px 18px;
-  border: 1px solid var(--line);
-  background: var(--paper);
 }
 
 .section-label {
@@ -149,22 +105,6 @@ h1 em {
   font-size: 14px;
   letter-spacing: 0;
   text-transform: none;
-}
-
-.checks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 13px;
-}
-
-.check-chip {
-  padding: 6px 9px;
-  border: 1px solid var(--line);
-  background: #faf9f5;
-  color: #514f49;
-  font-family: "Courier New", monospace;
-  font-size: 10px;
 }
 
 .workspace {
@@ -204,28 +144,11 @@ h1 em {
   font-size: 10px;
 }
 
-.search-label,
 .year-label {
   display: block;
   margin: 12px 0 6px;
   color: var(--muted);
   font-size: 11px;
-}
-
-#concert-search {
-  width: 100%;
-  min-height: 40px;
-  padding: 0 10px;
-  border: 1px solid var(--line);
-  border-radius: 0;
-  background: #fff;
-  color: var(--ink);
-  font-size: 12px;
-}
-
-#concert-search:focus {
-  outline: 2px solid rgba(214, 91, 57, 0.3);
-  outline-offset: 1px;
 }
 
 .year-filters {
@@ -243,17 +166,17 @@ h1 em {
   gap: 6px;
   padding: 0 8px;
   border: 1px solid var(--line);
-  background: #fff;
-  color: #514f49;
+  background: var(--paper);
+  color: var(--muted);
   cursor: pointer;
   font-size: 10px;
 }
 
 .year-chip:hover,
 .year-chip[aria-pressed="true"] {
-  border-color: var(--ink);
-  background: var(--ink);
-  color: #fff;
+  border-color: var(--primary-dark);
+  background: var(--primary-dark);
+  color: var(--paper);
 }
 
 .year-count {
@@ -315,7 +238,7 @@ h1 em {
 }
 
 .concert-row[aria-pressed="true"] {
-  box-shadow: inset 3px 0 var(--accent);
+  box-shadow: inset 3px 0 var(--primary);
 }
 
 .row-date,
@@ -383,7 +306,7 @@ h1 em {
 }
 
 .text-link {
-  color: #9c3d27;
+  color: var(--primary);
   font-size: 11px;
   text-underline-offset: 3px;
 }
@@ -392,8 +315,7 @@ h1 em {
   font-size: 9px;
 }
 
-.setlist-section,
-.media-section {
+.setlist-section {
   padding: 20px 0;
   border-bottom: 1px solid var(--line);
 }
@@ -409,15 +331,14 @@ h1 em {
 
 .set-title {
   margin-bottom: 7px;
-  color: #66635c;
+  color: var(--muted);
   font-family: "Courier New", monospace;
   font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
 }
 
-.song-list,
-.media-list {
+.song-list {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -427,12 +348,12 @@ h1 em {
   display: flex;
   gap: 10px;
   padding: 7px 0;
-  border-bottom: 1px solid #efede7;
+  border-bottom: 1px solid var(--line);
 }
 
 .song-number {
   flex: 0 0 24px;
-  color: #969188;
+  color: var(--muted);
   font-family: "Courier New", monospace;
   font-size: 9px;
 }
@@ -455,12 +376,12 @@ h1 em {
 .song-tag {
   padding: 2px 5px;
   background: var(--soft);
-  color: #605d55;
+  color: var(--primary-dark);
   font-size: 9px;
 }
 
 .song-search-link {
-  color: #9c3d27;
+  color: var(--primary);
   font-size: 9px;
   text-underline-offset: 2px;
 }
@@ -471,13 +392,6 @@ h1 em {
   color: var(--muted);
   font-size: 10px;
   line-height: 1.5;
-}
-
-.search-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
 }
 
 .button {
@@ -491,45 +405,13 @@ h1 em {
 }
 
 .button-secondary {
-  background: #fff;
+  background: var(--paper);
 }
 
 .button-secondary:hover {
-  border-color: var(--accent);
+  border-color: var(--primary);
 }
 
-.media-list {
-  margin-top: 14px;
-}
-
-.media-item {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 10px 0;
-  border-bottom: 1px solid #efede7;
-}
-
-.media-item-details {
-  display: grid;
-  gap: 4px;
-}
-
-.media-title {
-  font-size: 11px;
-  font-weight: 500;
-  line-height: 1.4;
-}
-
-.media-meta {
-  color: var(--muted);
-  font-family: "Courier New", monospace;
-  font-size: 9px;
-  text-transform: capitalize;
-}
-
-.media-note,
 .empty-message,
 .loading {
   margin: 12px 0 0;
@@ -540,6 +422,76 @@ h1 em {
 
 .empty-message {
   padding: 12px 0;
+}
+
+.trim-ui-button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.trim-ui-button:hover {
+  color: var(--primary);
+}
+
+.ui-hidden {
+  display: none !important;
+}
+
+.ui-trimming [data-ui-block] {
+  cursor: crosshair;
+}
+
+.ui-trimming [data-ui-block]:hover {
+  outline: 2px dashed var(--accent);
+  outline-offset: 4px;
+}
+
+.ui-trim-toolbar {
+  position: fixed;
+  z-index: 1000;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100% - 36px);
+  padding: 9px;
+  border: 1px solid var(--primary-dark);
+  background: var(--paper);
+  box-shadow: 0 8px 30px rgba(31, 64, 55, 0.12);
+}
+
+.ui-trim-toolbar[hidden] {
+  display: none;
+}
+
+.trim-title,
+.trim-count {
+  color: var(--muted);
+  font-family: "Courier New", monospace;
+  font-size: 9px;
+  text-transform: uppercase;
+}
+
+.trim-count {
+  min-width: 52px;
+}
+
+.trim-action {
+  min-height: 32px;
+  padding: 0 9px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.trim-done {
+  border-color: var(--primary-dark);
+  background: var(--primary-dark);
+  color: var(--paper);
 }
 
 .footer {
@@ -599,22 +551,6 @@ h1 em {
   .page,
   .footer {
     width: calc(100% - 32px);
-  }
-
-  .intro {
-    min-height: 0;
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 15px;
-    padding: 31px 0;
-  }
-
-  .intro-copy {
-    font-size: 12px;
-  }
-
-  .data-check {
-    padding: 14px;
   }
 
   .workspace {

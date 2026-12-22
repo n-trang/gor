@@ -6,7 +6,6 @@ const outputDirectory = resolve("public/data");
 const files = [
   "harry-styles-setlists.json",
   "harry-styles-media-discovery.json",
-  "harry-styles-media.json",
 ];
 
 await mkdir(outputDirectory, { recursive: true });

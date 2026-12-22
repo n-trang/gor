@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:04:47.262Z",
+  "generatedAt": "2026-12-22T11:32:45.277Z",
   "source": {
     "file": "harry-styles-setlists.json",
     "totalConcerts": 388,
@@ -19,9 +19,6 @@
       "city": "Sydney",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/accor-stadium-sydney-australia-434a1fdf.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Accor+Stadium+Sydney+Australia+13+December+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -240,9 +237,6 @@
       "city": "Sydney",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/accor-stadium-sydney-australia-5b4a1fd8.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Accor+Stadium+Sydney+Australia+12+December+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -461,9 +455,6 @@
       "city": "Melbourne",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/marvel-stadium-melbourne-australia-13741d41.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Marvel+Stadium+Melbourne+Australia+4+December+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -673,9 +664,6 @@
       "city": "Melbourne",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/marvel-stadium-melbourne-australia-6b4a5272.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Marvel+Stadium+Melbourne+Australia+2+December+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -885,9 +873,6 @@
       "city": "Melbourne",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/marvel-stadium-melbourne-australia-4b4a1fda.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Marvel+Stadium+Melbourne+Australia+28+November+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -1097,9 +1082,6 @@
       "city": "Melbourne",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/marvel-stadium-melbourne-australia-434a1fdb.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Marvel+Stadium+Melbourne+Australia+27+November+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -1309,9 +1291,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-7b4a1e78.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+31+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -1521,9 +1500,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-734a1e15.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+30+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -1742,9 +1718,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-634a1e17.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+28+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -1963,9 +1936,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-6b4a1e12.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+24+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -2175,9 +2145,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-634a1e13.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+23+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -2378,9 +2345,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-734a1e1d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+21+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -2590,9 +2554,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-6b4a1e1e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+17+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -2793,9 +2754,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-7b4a1e18.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+16+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -3005,9 +2963,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-6b4a1e1a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+14+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -3208,9 +3163,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-6b4a1e26.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+10+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -3411,9 +3363,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-734a1e21.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+9+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -3623,9 +3572,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-634a1e23.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+7+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -3826,9 +3772,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-7b4a1e2c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+3+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -4029,9 +3972,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-6b4a1e2e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+2+October+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -4232,9 +4172,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-634a1e2f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+30+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -4444,9 +4381,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-7b4a1e28.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+26+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -4656,9 +4590,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-734a1e29.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+25+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -4859,9 +4790,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-634a1e2b.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+23+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -5071,9 +4999,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-7b4a1e34.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+19+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -5283,9 +5208,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-734a1e35.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+18+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -5486,9 +5408,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-734a1e31.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+16+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -5689,9 +5608,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-6b4a1e32.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+12+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -5892,9 +5808,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-734a1e3d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+11+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -6113,9 +6026,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-7b4a1e38.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+9+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -6325,9 +6235,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-7b4a1e44.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+5+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -6528,9 +6435,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-6b4a1e46.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+4+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -6740,9 +6644,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-6b4a1e7a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+2+September+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -6952,9 +6853,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-5b4a1f98.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+29+August+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -7164,9 +7062,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-534a1f99.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+28+August+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -7376,9 +7271,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/madison-square-garden-new-york-ny-4b4a1f9a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+26+August+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -7579,9 +7471,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/estadio-gnp-seguros-mexico-city-mexico-337474dd.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+GNP+Seguros+Mexico+City+Mexico+10+August+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -7791,9 +7680,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/estadio-gnp-seguros-mexico-city-mexico-6b741e86.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+GNP+Seguros+Mexico+City+Mexico+8+August+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -8003,9 +7889,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/estadio-gnp-seguros-mexico-city-mexico-237474e7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+GNP+Seguros+Mexico+City+Mexico+7+August+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -8215,9 +8098,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/estadio-gnp-seguros-mexico-city-mexico-3b7474f4.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+GNP+Seguros+Mexico+City+Mexico+4+August+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -8427,9 +8307,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/estadio-gnp-seguros-mexico-city-mexico-434a1fe7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+GNP+Seguros+Mexico+City+Mexico+1+August+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -8639,9 +8516,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/estadio-gnp-seguros-mexico-city-mexico-5b4a1fe0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+GNP+Seguros+Mexico+City+Mexico+31+July+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -8851,9 +8725,6 @@
       "city": "São Paulo",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/morumbis-sao-paulo-brazil-634a526f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+MorumBIS+S%C3%A3o+Paulo+Brazil+24+July+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -9072,9 +8943,6 @@
       "city": "São Paulo",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/morumbis-sao-paulo-brazil-5b4a1fe8.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+MorumBIS+S%C3%A3o+Paulo+Brazil+18+July+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -9284,9 +9152,6 @@
       "city": "São Paulo",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/morumbis-sao-paulo-brazil-534a1fe9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+MorumBIS+S%C3%A3o+Paulo+Brazil+17+July+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -9496,9 +9361,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-3b4a5400.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+4+July+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -9708,9 +9570,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-3b4a540c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+3+July+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -9920,9 +9779,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-634a621f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+1+July+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -10132,9 +9988,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-7b4a6220.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+29+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -10353,9 +10206,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-34a6d27.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+27+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -10565,9 +10415,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-134a6d2d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+26+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -10786,9 +10633,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-4b4a1fee.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+23+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -10998,9 +10842,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-5b4a1fe4.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+20+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -11210,9 +11051,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-534a1fe5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+19+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -11431,9 +11269,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-4b4a1fe6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+17+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -11652,9 +11487,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/royal-festival-hall-london-england-3b766030.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Royal+Festival+Hall+London+United+Kingdom+16+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -11783,9 +11615,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-534a1fe1.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+13+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -11995,9 +11824,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/wembley-stadium-london-england-434a1fe3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+12+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -12207,9 +12033,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-4b4a6332.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+5+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -12410,9 +12233,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-434a6333.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+4+June+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -12613,9 +12433,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-534a633d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+30+May+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -12816,9 +12633,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-434a633f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+29+May+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -13019,9 +12833,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-434a1fd7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+26+May+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -13222,9 +13033,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-5b4a1fd0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+23+May+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -13434,9 +13242,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-534a1fd1.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+22+May+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -13637,9 +13442,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-434a1fd3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+20+May+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -13840,9 +13642,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-534a1fdd.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+17+May+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -14052,9 +13851,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/johan-cruijff-arena-amsterdam-netherlands-4b4a1fde.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+16+May+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -14255,9 +14051,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/saturday-night-live-new-york-ny-3b4890e0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Saturday+Night+Live+New+York+United+States+14+March+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -14287,9 +14080,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/saturday-night-live-new-york-ny-234890ef.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Saturday+Night+Live+New+York+United+States+14+March+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -14319,9 +14109,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/royal-festival-hall-london-england-33487879.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Royal+Festival+Hall+London+United+Kingdom+12+March+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -14378,9 +14165,6 @@
       "city": "Manchester",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/co-op-live-manchester-england-b4bfdd2.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Co-op+Live+Manchester+United+Kingdom+6+March+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 1,
@@ -14554,9 +14338,6 @@
       "city": "Manchester",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/co-op-live-manchester-england-634a56d3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Co-op+Live+Manchester+United+Kingdom+28+February+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -14577,9 +14358,6 @@
       "city": "Paris",
       "country": "France",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2026/musee-bourdelle-paris-france-2376500f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Mus%C3%A9e+Bourdelle+Paris+France+1+February+2026+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -14600,9 +14378,6 @@
       "city": "Reggio nell'Emilia",
       "country": "Italy",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/rcf-arena-campovolo-reggio-nellemilia-italy-4ba4afda.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+RCF+Arena+Campovolo+Reggio+nell%27Emilia+Italy+22+July+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -14830,9 +14605,6 @@
       "city": "Oeiras",
       "country": "Portugal",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/passeio-maritimo-de-alges-oeiras-portugal-3ba7585c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Passeio+Mar%C3%ADtimo+de+Alg%C3%A9s+Oeiras+Portugal+18+July+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -15033,9 +14805,6 @@
       "city": "Madrid",
       "country": "Spain",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/espacio-mad-cool-villaverde-madrid-spain-2ba704de.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Espacio+Mad+Cool+Villaverde+Madrid+Spain+14+July+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -15236,9 +15005,6 @@
       "city": "Barcelona",
       "country": "Spain",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/estadi-olimpic-lluis-companys-barcelona-spain-5ba71fcc.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadi+Ol%C3%ADmpic+Llu%C3%ADs+Companys+Barcelona+Spain+12+July+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -15430,9 +15196,6 @@
       "city": "Vienna",
       "country": "Austria",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/ernst-happel-stadion-vienna-austria-43a7cbef.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Ernst+Happel+Stadion+Vienna+Austria+8+July+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -15615,9 +15378,6 @@
       "city": "Frankfurt",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/deutsche-bank-park-frankfurt-germany-53a7dfe9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Deutsche+Bank+Park+Frankfurt+Germany+6+July+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -15800,9 +15560,6 @@
       "city": "Frankfurt",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/deutsche-bank-park-frankfurt-germany-3a7e50f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Deutsche+Bank+Park+Frankfurt+Germany+5+July+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -15994,9 +15751,6 @@
       "city": "Warsaw",
       "country": "Poland",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/pge-narodowy-warsaw-poland-43a7876f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+PGE+Narodowy+Warsaw+Poland+2+July+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -16197,9 +15951,6 @@
       "city": "Dusseldorf",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/merkur-spiel-arena-dusseldorf-germany-1ba7b1b4.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Merkur+Spiel-Arena+Dusseldorf+Germany+28+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -16400,9 +16151,6 @@
       "city": "Dusseldorf",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/merkur-spiel-arena-dusseldorf-germany-1ba7bdec.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Merkur+Spiel-Arena+Dusseldorf+Germany+27+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -16585,9 +16333,6 @@
       "city": "Werchter",
       "country": "Belgium",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/festivalpark-werchter-belgium-4ba66362.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Festivalpark+Werchter+Belgium+24+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -16779,9 +16524,6 @@
       "city": "Cardiff",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/principality-stadium-cardiff-wales-13a67dbd.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Principality+Stadium+Cardiff+United+Kingdom+21+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -16964,9 +16706,6 @@
       "city": "Cardiff",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/principality-stadium-cardiff-wales-63a60a37.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Principality+Stadium+Cardiff+United+Kingdom+20+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -17158,9 +16897,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/wembley-stadium-london-england-63a62ee7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+17+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -17379,9 +17115,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/wembley-stadium-london-england-6ba63a1e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+16+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -17591,9 +17324,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/wembley-stadium-london-england-23a6c4f7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+14+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -17794,9 +17524,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/wembley-stadium-london-england-63a6d29b.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+13+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -17997,9 +17724,6 @@
       "city": "Slane",
       "country": "Ireland",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/slane-castle-slane-ireland-5ba6f344.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Slane+Castle+Slane+Ireland+10+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -18209,9 +17933,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/johan-cruijff-arena-amsterdam-netherlands-43a69f2f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+6+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -18403,9 +18124,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/johan-cruijff-arena-amsterdam-netherlands-1ba6a5d4.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+5+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -18588,9 +18306,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/johan-cruijff-arena-amsterdam-netherlands-1ba6adb8.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Johan+Cruijff+ArenA+Amsterdam+Netherlands+4+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -18791,9 +18506,6 @@
       "city": "Saint-Denis",
       "country": "France",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/stade-de-france-saint-denis-france-4bb9471e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Stade+de+France+Saint-Denis+France+2+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -18985,9 +18697,6 @@
       "city": "Saint-Denis",
       "country": "France",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/stade-de-france-saint-denis-france-1bb94df0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Stade+de+France+Saint-Denis+France+1+June+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -19179,9 +18888,6 @@
       "city": "Edinburgh",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/bt-murrayfield-stadium-edinburgh-scotland-53b907b9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+BT+Murrayfield+Stadium+Edinburgh+United+Kingdom+27+May+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -19382,9 +19088,6 @@
       "city": "Edinburgh",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/bt-murrayfield-stadium-edinburgh-scotland-3b90def.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+BT+Murrayfield+Stadium+Edinburgh+United+Kingdom+26+May+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -19576,9 +19279,6 @@
       "city": "Coventry",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/coventry-building-society-arena-coventry-england-2bb92412.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Coventry+Building+Society+Arena+Coventry+United+Kingdom+23+May+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -19779,9 +19479,6 @@
       "city": "Coventry",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/coventry-building-society-arena-coventry-england-73b9327d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Coventry+Building+Society+Arena+Coventry+United+Kingdom+22+May+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -19964,9 +19661,6 @@
       "city": "Munich",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/olympiastadion-munich-germany-2bb9d40e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Olympiastadion+Munich+Germany+18+May+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -20149,9 +19843,6 @@
       "city": "Munich",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/olympiastadion-munich-germany-33b9dc59.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Olympiastadion+Munich+Germany+17+May+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -20334,9 +20025,6 @@
       "city": "Horsens",
       "country": "Denmark",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/casa-arena-horsens-horsens-denmark-43b9fff3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+CASA+Arena+Horsens+Horsens+Denmark+14+May+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -20537,9 +20225,6 @@
       "city": "Horsens",
       "country": "Denmark",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/casa-arena-horsens-horsens-denmark-3bb98420.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+CASA+Arena+Horsens+Horsens+Denmark+13+May+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -20722,9 +20407,6 @@
       "city": "Tokyo",
       "country": "Japan",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/ariake-arena-tokyo-japan-4bbbdfba.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+ARIAKE+ARENA+Tokyo+Japan+25+March+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -20898,9 +20580,6 @@
       "city": "Tokyo",
       "country": "Japan",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/ariake-arena-tokyo-japan-6bbbea0a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+ARIAKE+ARENA+Tokyo+Japan+24+March+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -21074,9 +20753,6 @@
       "city": "Seoul",
       "country": "South Korea",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/kspo-dome-seoul-south-korea-7bbb8e74.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+KSPO+DOME+Seoul+South+Korea+20+March+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -21259,9 +20935,6 @@
       "city": "Singapore",
       "country": "Singapore",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/national-stadium-singapore-singapore-3bba983.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+National+Stadium+Singapore+Singapore+17+March+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -21435,9 +21108,6 @@
       "city": "Santa Maria",
       "country": "Philippines",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/philippine-arena-santa-maria-philippines-bba49aa.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Philippine+Arena+Santa+Maria+Philippines+14+March+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -21620,9 +21290,6 @@
       "city": "Bangkok",
       "country": "Thailand",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/rajamangala-national-stadium-bangkok-thailand-2bba686a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Rajamangala+National+Stadium+Bangkok+Thailand+11+March+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -21796,9 +21463,6 @@
       "city": "Auckland",
       "country": "New Zealand",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/mount-smart-stadium-auckland-new-zealand-bba0d02.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Mount+Smart+Stadium+Auckland+New+Zealand+7+March+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -21999,9 +21663,6 @@
       "city": "Sydney",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/accor-stadium-sydney-australia-3ba296f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Accor+Stadium+Sydney+Australia+4+March+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -22184,9 +21845,6 @@
       "city": "Sydney",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/accor-stadium-sydney-australia-6bba36a2.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Accor+Stadium+Sydney+Australia+3+March+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -22378,9 +22036,6 @@
       "city": "Gold Coast",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/heritage-bank-stadium-gold-coast-australia-6bbad242.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Heritage+Bank+Stadium+Gold+Coast+Australia+28+February+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -22563,9 +22218,6 @@
       "city": "Melbourne",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/marvel-stadium-melbourne-australia-3bbaec14.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Marvel+Stadium+Melbourne+Australia+25+February+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -22748,9 +22400,6 @@
       "city": "Melbourne",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/marvel-stadium-melbourne-australia-bbaf57e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Marvel+Stadium+Melbourne+Australia+24+February+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -22933,9 +22582,6 @@
       "city": "Perth",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/hbf-park-perth-australia-23ba9407.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+HBF+Park+Perth+Australia+20+February+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -23127,9 +22773,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/the-o2-arena-london-england-1bbd51d8.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+O2+Arena+London+United+Kingdom+11+February+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -23150,9 +22793,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/cryptocom-arena-los-angeles-ca-53bd03a1.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Crypto.com+Arena+Los+Angeles+United+States+5+February+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -23173,9 +22813,6 @@
       "city": "Thousand Palms",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/acrisure-arena-thousand-palms-ca-bbd2576.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Acrisure+Arena+Thousand+Palms+United+States+1+February+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -23358,9 +22995,6 @@
       "city": "Thousand Palms",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/acrisure-arena-thousand-palms-ca-33bd3091.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Acrisure+Arena+Thousand+Palms+United+States+31+January+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -23534,9 +23168,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/kia-forum-inglewood-ca-3bdc11f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+29+January+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -23728,9 +23359,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/kia-forum-inglewood-ca-43bdd72f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+27+January+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -23904,9 +23532,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2023/kia-forum-inglewood-ca-5bbddf04.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+26+January+2023+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -24080,9 +23705,6 @@
       "city": "São Paulo",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/allianz-parque-sao-paulo-brazil-33bc9c05.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Allianz+Parque+S%C3%A3o+Paulo+Brazil+14+December+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -24265,9 +23887,6 @@
       "city": "São Paulo",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/allianz-parque-sao-paulo-brazil-6bbca602.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Allianz+Parque+S%C3%A3o+Paulo+Brazil+13+December+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -24450,9 +24069,6 @@
       "city": "Curitiba",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/pedreira-paulo-leminski-curitiba-brazil-2bbcbcce.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Pedreira+Paulo+Leminski+Curitiba+Brazil+10+December+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -24635,9 +24251,6 @@
       "city": "Rio de Janeiro",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/area-externa-da-jeunesse-arena-rio-de-janeiro-brazil-33bf5899.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+%C3%81rea+Externa+da+Jeunesse+Arena+Rio+de+Janeiro+Brazil+8+December+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -24820,9 +24433,6 @@
       "city": "São Paulo",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/allianz-parque-sao-paulo-brazil-7bbf6a9c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Allianz+Parque+S%C3%A3o+Paulo+Brazil+6+December+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -25005,9 +24615,6 @@
       "city": "Buenos Aires",
       "country": "Argentina",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/estadio-river-plate-buenos-aires-argentina-43bf0307.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+River+Plate+Buenos+Aires+Argentina+4+December+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -25190,9 +24797,6 @@
       "city": "Buenos Aires",
       "country": "Argentina",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/estadio-river-plate-buenos-aires-argentina-63bf0e57.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+River+Plate+Buenos+Aires+Argentina+3+December+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -25393,9 +24997,6 @@
       "city": "Santiago",
       "country": "Chile",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/estadio-bicentenario-de-la-florida-santiago-chile-4bbf238e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+Bicentenario+de+La+Florida+Santiago+Chile+1+December+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -25587,9 +25188,6 @@
       "city": "Lima",
       "country": "Peru",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/estadio-nacional-lima-peru-63bf2a4b.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Estadio+Nacional+Lima+Peru+29+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -25781,9 +25379,6 @@
       "city": "Bogota",
       "country": "Colombia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/coliseo-live-bogota-colombia-bbf398e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Coliseo+Live+Bogota+Colombia+27+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -25966,9 +25561,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/foro-sol-mexico-city-mexico-3bbfd8cc.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Foro+Sol+Mexico+City+Mexico+25+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -26160,9 +25752,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/foro-sol-mexico-city-mexico-3bbfe498.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Foro+Sol+Mexico+City+Mexico+24+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -26363,9 +25952,6 @@
       "city": "Monterrey",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/arena-monterrey-monterrey-mexico-53bfff9d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Arena+Monterrey+Monterrey+Mexico+22+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -26548,9 +26134,6 @@
       "city": "Guadalajara",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/arena-vfg-guadalajara-mexico-7bbf9274.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Arena+VFG+Guadalajara+Mexico+20+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -26733,9 +26316,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-5bbe4ba4.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+15+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -26927,9 +26507,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-23be50d7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+14+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -27103,9 +26680,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-5bbe6b14.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+12+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -27279,9 +26853,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-2bbe709e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+11+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -27455,9 +27026,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-53be0b75.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+9+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -27640,9 +27208,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-53becfa5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+2+November+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -27816,9 +27381,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-2bbedcea.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+31+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -28001,9 +27563,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-43bef7db.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+29+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -28177,9 +27736,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-4bbefb92.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+28+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -28353,9 +27909,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-23be905f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+26+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -28529,9 +28082,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-7bbea210.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+24+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -28705,9 +28255,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/kia-forum-inglewood-ca-7bbea21c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Kia+Forum+Inglewood+United+States+23+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -28890,9 +28437,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/united-center-chicago-il-7bb1029c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+United+Center+Chicago+United+States+15+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -29084,9 +28628,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/united-center-chicago-il-5bb10b00.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+United+Center+Chicago+United+States+14+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -29260,9 +28801,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/united-center-chicago-il-43b113f7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+United+Center+Chicago+United+States+13+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -29445,9 +28983,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/united-center-chicago-il-4bb12f8a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+United+Center+Chicago+United+States+10+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -29621,9 +29156,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/united-center-chicago-il-43b12f8f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+United+Center+Chicago+United+States+9+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -29797,9 +29329,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/united-center-chicago-il-53b12f89.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+United+Center+Chicago+United+States+8+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -29982,9 +29511,6 @@
       "city": "Austin",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/moody-center-austin-tx-13b1d9cd.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Moody+Center+Austin+United+States+3+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -30176,9 +29702,6 @@
       "city": "Austin",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/moody-center-austin-tx-73b1e2e9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Moody+Center+Austin+United+States+2+October+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -30361,9 +29884,6 @@
       "city": "Austin",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/moody-center-austin-tx-4bb19b2a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Moody+Center+Austin+United+States+29+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -30537,9 +30057,6 @@
       "city": "Austin",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/moody-center-austin-tx-23b190cf.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Moody+Center+Austin+United+States+28+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -30731,9 +30248,6 @@
       "city": "Austin",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/moody-center-austin-tx-7bb1be60.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Moody+Center+Austin+United+States+26+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -30907,9 +30421,6 @@
       "city": "Austin",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/moody-center-austin-tx-bb0417a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Moody+Center+Austin+United+States+25+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -31083,9 +30594,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-43b07763.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+21+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -31268,9 +30776,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-63b02afb.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+15+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -31444,9 +30949,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-5bb03b98.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+14+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -31620,9 +31122,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-73b0e231.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+10+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -31814,9 +31313,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-5bb0f7fc.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+8+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -31999,9 +31495,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-1bb0fdfc.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+7+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -32184,9 +31677,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-5bb08ffc.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+3+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -32369,9 +31859,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-3b095b7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+2+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -32554,9 +32041,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-63b0ba0f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+1+September+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -32739,9 +32223,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-1bb34114.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+28+August+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -32915,9 +32396,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-7bb34e14.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+27+August+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -33109,9 +32587,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-4bb35712.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+26+August+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -33285,9 +32760,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-53b32365.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+22+August+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -33470,9 +32942,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-4bb32366.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+21+August+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -33655,9 +33124,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/madison-square-garden-new-york-ny-73b3366d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+20+August+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -33840,9 +33306,6 @@
       "city": "Toronto",
       "country": "Canada",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/scotiabank-arena-toronto-on-canada-33b3dc3d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Scotiabank+Arena+Toronto+Canada+16+August+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -34016,9 +33479,6 @@
       "city": "Toronto",
       "country": "Canada",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/scotiabank-arena-toronto-on-canada-7bb3e668.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Scotiabank+Arena+Toronto+Canada+15+August+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -34192,9 +33652,6 @@
       "city": "Lisbon",
       "country": "Portugal",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/altice-arena-lisbon-portugal-3b20d13.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Altice+Arena+Lisbon+Portugal+31+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -34395,9 +33852,6 @@
       "city": "Madrid",
       "country": "Spain",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/wizink-center-madrid-spain-7bb222c8.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+WiZink+Center+Madrid+Spain+29+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -34580,9 +34034,6 @@
       "city": "Turin",
       "country": "Italy",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/pala-alpitour-turin-italy-3b23507.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Pala+Alpitour+Turin+Italy+26+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -34774,9 +34225,6 @@
       "city": "Casalecchio di Reno",
       "country": "Italy",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/unipol-arena-casalecchio-di-reno-italy-1bb2c9e0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Unipol+Arena+Casalecchio+di+Reno+Italy+25+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -34968,9 +34416,6 @@
       "city": "Cologne",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/lanxess-arena-cologne-germany-5bb2ebc4.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Lanxess+Arena+Cologne+Germany+22+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -35162,9 +34607,6 @@
       "city": "Berlin",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/mercedes-benz-arena-berlin-germany-63b286df.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Mercedes-Benz+Arena+Berlin+Germany+20+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -35356,9 +34798,6 @@
       "city": "Kraków",
       "country": "Poland",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/tauron-arena-krakow-krakow-poland-5bb29b0c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+TAURON+Arena+Krak%C3%B3w+Krak%C3%B3w+Poland+18+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -35541,9 +34980,6 @@
       "city": "Vienna",
       "country": "Austria",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/halle-d-vienna-austria-23b2b0b7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Halle+D+Vienna+Austria+16+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -35735,9 +35171,6 @@
       "city": "Prague",
       "country": "Czechia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/o2-arena-prague-czechia-33b2bccd.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+O2+arena+Prague+Czechia+15+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -35920,9 +35353,6 @@
       "city": "Budapest",
       "country": "Hungary",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/papp-laszlo-sportarena-budapest-hungary-bb54d7a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Papp+L%C3%A1szl%C3%B3+Sportar%C3%A9na+Budapest+Hungary+13+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -36114,9 +35544,6 @@
       "city": "Munich",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/olympiahalle-munich-germany-1bb56528.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Olympiahalle+Munich+Germany+11+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -36308,9 +35735,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/ziggo-dome-amsterdam-netherlands-73b506c9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Ziggo+Dome+Amsterdam+Netherlands+9+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -36502,9 +35926,6 @@
       "city": "Merksem",
       "country": "Belgium",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/sportpaleis-merksem-belgium-33b520e1.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Sportpaleis+Merksem+Belgium+7+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -36687,9 +36108,6 @@
       "city": "Paris",
       "country": "France",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/accor-arena-paris-france-3b531a3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Accor+Arena+Paris+France+5+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -36881,9 +36299,6 @@
       "city": "Fornebu",
       "country": "Norway",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/telenor-arena-fornebu-norway-53b5e3f5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Telenor+Arena+Fornebu+Norway+1+July+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -37075,9 +36490,6 @@
       "city": "Stockholm",
       "country": "Sweden",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/tele2-arena-stockholm-sweden-23b5f453.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Tele2+Arena+Stockholm+Sweden+29+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -37260,9 +36672,6 @@
       "city": "Hamburg",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/volksparkstadion-hamburg-germany-7bb59284.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Volksparkstadion+Hamburg+Germany+26+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -37445,9 +36854,6 @@
       "city": "Dublin",
       "country": "Ireland",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/aviva-stadium-dublin-ireland-3b5b593.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Aviva+Stadium+Dublin+Ireland+22+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -37639,9 +37045,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/wembley-stadium-london-england-5bb453b0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+19+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -37833,9 +37236,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/wembley-stadium-london-england-6bb45eb6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+18+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -38018,9 +37418,6 @@
       "city": "Manchester",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/emirates-old-trafford-manchester-england-5bb477f4.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Emirates+Old+Trafford+Manchester+United+Kingdom+16+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -38203,9 +37600,6 @@
       "city": "Manchester",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/emirates-old-trafford-manchester-england-33b47c25.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Emirates+Old+Trafford+Manchester+United+Kingdom+15+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -38388,9 +37782,6 @@
       "city": "Tokyo",
       "country": "Japan",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/the-first-take-tokyo-japan-1bb5d904.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+THE+FIRST+TAKE+Tokyo+Japan+13+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -38411,9 +37802,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/wembley-stadium-london-england-13b41d7d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wembley+Stadium+London+United+Kingdom+12+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -38470,9 +37858,6 @@
       "city": "Glasgow",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/ibrox-stadium-glasgow-scotland-43b42bb3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Ibrox+Stadium+Glasgow+United+Kingdom+11+June+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -38673,9 +38058,6 @@
       "city": "Coventry",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/war-memorial-park-coventry-england-bb4b19a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+War+Memorial+Park+Coventry+United+Kingdom+29+May+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -38795,9 +38177,6 @@
       "city": "Coventry",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/war-memorial-park-coventry-england-1b736d28.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+War+Memorial+Park+Coventry+United+Kingdom+29+May+2022+concert+photos"
-      },
       "performanceSearches": []
     },
     {
@@ -38808,9 +38187,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/bbc-radio-1s-live-lounge-new-york-ny-4bb74fa6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+BBC+Radio+1%27s+Live+Lounge+New+York+United+States+24+May+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -38867,9 +38243,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/o2-academy-brixton-london-england-33b76449.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+O2+Academy+Brixton+London+United+Kingdom+24+May+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -39052,9 +38425,6 @@
       "city": "Elmont",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/ubs-arena-elmont-ny-5bb70f98.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+UBS+Arena+Elmont+United+States+20+May+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -39237,9 +38607,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/today-show-new-york-ny-73b70ad5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Today+Show+New+York+United+States+19+May+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -39305,9 +38672,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/howard-stern-radio-program-new-york-ny-6bb70aaa.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Howard+Stern+Radio+Program+New+York+United+States+18+May+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -39337,9 +38701,6 @@
       "city": "Indio",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/empire-polo-club-indio-ca-3bb61894.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Empire+Polo+Club+Indio+United+States+22+April+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -39504,9 +38865,6 @@
       "city": "Indio",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2022/empire-polo-club-indio-ca-4bb6f78e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Empire+Polo+Club+Indio+United+States+15+April+2022+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -39680,9 +39038,6 @@
       "city": "Elmont",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/ubs-arena-elmont-ny-6b8a4e36.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+UBS+Arena+Elmont+United+States+28+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -39874,9 +39229,6 @@
       "city": "North Little Rock",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/simmons-bank-arena-north-little-rock-ar-4b8a732a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Simmons+Bank+Arena+North+Little+Rock+United+States+24+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -40050,9 +39402,6 @@
       "city": "Houston",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/toyota-center-houston-tx-2b8a789e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Toyota+Center+Houston+United+States+23+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -40217,9 +39566,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/the-forum-inglewood-ca-638a12a3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Forum+Inglewood+United+States+20+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -40393,9 +39739,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/the-forum-inglewood-ca-5b8a1724.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Forum+Inglewood+United+States+19+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -40578,9 +39921,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/the-forum-inglewood-ca-438a2b2f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Forum+Inglewood+United+States+17+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -40754,9 +40094,6 @@
       "city": "San Diego",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/pechanga-arena-san-diego-ca-7b8a3ad8.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Pechanga+Arena+San+Diego+United+States+15+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -40930,9 +40267,6 @@
       "city": "Glendale",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/gila-river-arena-glendale-az-238ac45f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Gila+River+Arena+Glendale+United+States+13+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -41106,9 +40440,6 @@
       "city": "San Jose",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/sap-center-at-san-jose-san-jose-ca-2b8ad422.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+SAP+Center+at+San+Jose+San+Jose+United+States+11+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -41273,9 +40604,6 @@
       "city": "Sacramento",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/golden-1-center-sacramento-ca-3b8adc9c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Golden+1+Center+Sacramento+United+States+10+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -41440,9 +40768,6 @@
       "city": "Portland",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/moda-center-portland-or-6b8aea66.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Moda+Center+Portland+United+States+8+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -41607,9 +40932,6 @@
       "city": "Tacoma",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/tacoma-dome-tacoma-wa-7b8aea60.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Tacoma+Dome+Tacoma+United+States+7+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -41774,9 +41096,6 @@
       "city": "Milwaukee",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/fiserv-forum-milwaukee-wi-238a8c77.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Fiserv+Forum+Milwaukee+United+States+3+November+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -41941,9 +41260,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/madison-square-garden-new-york-ny-38a9177.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+31+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -42099,9 +41415,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/madison-square-garden-new-york-ny-7b8a9ae0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+30+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -42257,9 +41570,6 @@
       "city": "Atlanta",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/state-farm-arena-atlanta-ga-7b8abed4.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+State+Farm+Arena+Atlanta+United+States+28+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -42424,9 +41734,6 @@
       "city": "Atlanta",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/state-farm-arena-atlanta-ga-38d4193.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+State+Farm+Arena+Atlanta+United+States+27+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -42591,9 +41898,6 @@
       "city": "Boston",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/td-garden-boston-ma-b8d5172.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+TD+Garden+Boston+United+States+25+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -42767,9 +42071,6 @@
       "city": "Uncasville",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/mohegan-sun-arena-uncasville-ct-438d63d3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Mohegan+Sun+Arena+Uncasville+United+States+23+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -42934,9 +42235,6 @@
       "city": "Uncasville",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/mohegan-sun-arena-uncasville-ct-7b8d726c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Mohegan+Sun+Arena+Uncasville+United+States+21+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -43110,9 +42408,6 @@
       "city": "Cleveland",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/rocket-mortgage-fieldhouse-cleveland-oh-238d0053.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Rocket+Mortgage+FieldHouse+Cleveland+United+States+18+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -43286,9 +42581,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/madison-square-garden-new-york-ny-238d1083.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+16+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -43471,9 +42763,6 @@
       "city": "Pittsburgh",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/ppg-paints-arena-pittsburgh-pa-38d19ff.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+PPG+Paints+Arena+Pittsburgh+United+States+14+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -43647,9 +42936,6 @@
       "city": "Raleigh",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/pnc-arena-raleigh-nc-538d23cd.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+PNC+Arena+Raleigh+United+States+12+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -43814,9 +43100,6 @@
       "city": "Tampa",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/amalie-arena-tampa-fl-4b8d376e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Amalie+Arena+Tampa+United+States+10+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -43990,9 +43273,6 @@
       "city": "Sunrise",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/fla-live-arena-sunrise-fl-238dc493.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+FLA+Live+Arena+Sunrise+United+States+8+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -44166,9 +43446,6 @@
       "city": "Orlando",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/amway-center-orlando-fl-638dcef7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Amway+Center+Orlando+United+States+7+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -44333,9 +43610,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/madison-square-garden-new-york-ny-5b8de3e0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+4+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -44509,9 +43783,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/madison-square-garden-new-york-ny-138de55d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+3+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -44685,9 +43956,6 @@
       "city": "Nashville",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/bridgestone-arena-nashville-tn-538defcd.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Bridgestone+Arena+Nashville+United+States+1+October+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -44861,9 +44129,6 @@
       "city": "Nashville",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/bridgestone-arena-nashville-tn-338dec99.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Bridgestone+Arena+Nashville+United+States+29+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -45028,9 +44293,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/united-center-chicago-il-538d93a1.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+United+Center+Chicago+United+States+25+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -45204,9 +44466,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/united-center-chicago-il-438d97f7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+United+Center+Chicago+United+States+24+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -45371,9 +44630,6 @@
       "city": "St. Paul",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/xcel-energy-center-st-paul-mn-2b8dacce.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Xcel+Energy+Center+St.+Paul+United+States+22+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -45538,9 +44794,6 @@
       "city": "Detroit",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/little-caesars-arena-detroit-mi-38dbd9f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Little+Caesars+Arena+Detroit+United+States+20+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -45714,9 +44967,6 @@
       "city": "Washington",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/capital-one-arena-washington-dc-4b8c5fbe.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Capital+One+Arena+Washington+United+States+18+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -45890,9 +45140,6 @@
       "city": "Philadelphia",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/wells-fargo-center-philadelphia-pa-537e23f9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wells+Fargo+Center+Philadelphia+United+States+17+September+2021+concert+photos"
-      },
       "performanceSearches": []
     },
     {
@@ -45903,9 +45150,6 @@
       "city": "Philadelphia",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/wells-fargo-center-philadelphia-pa-2b8c68b6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wells+Fargo+Center+Philadelphia+United+States+17+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -46070,9 +45314,6 @@
       "city": "St. Louis",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/enterprise-center-st-louis-mo-38c71cb.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Enterprise+Center+St.+Louis+United+States+15+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -46237,9 +45478,6 @@
       "city": "Dallas",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/american-airlines-center-dallas-tx-3b8c108c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+American+Airlines+Center+Dallas+United+States+11+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -46404,9 +45642,6 @@
       "city": "San Antonio",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/atandt-center-san-antonio-tx-1b8c1590.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+AT%26T+Center+San+Antonio+United+States+9+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -46571,9 +45806,6 @@
       "city": "Denver",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/ball-arena-denver-co-7b8c2e6c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Ball+Arena+Denver+United+States+7+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -46738,9 +45970,6 @@
       "city": "Las Vegas",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/mgm-grand-garden-arena-las-vegas-nv-338c2c99.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+MGM+Grand+Garden+Arena+Las+Vegas+United+States+4+September+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -46905,9 +46134,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2021/los-angeles-convention-center-los-angeles-ca-3381b0f1.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Los+Angeles+Convention+Center+Los+Angeles+United+States+14+March+2021+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -46928,9 +46154,6 @@
       "city": "Unknown City",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2020/private-venue-unknown-city-53824725.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Private+Venue+Unknown+City+United+States+10+December+2020+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -46969,9 +46192,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2020/howard-stern-radio-program-new-york-ny-5bbdf70c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Howard+Stern+Radio+Program+New+York+United+States+2+March+2020+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47001,9 +46221,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2020/bowery-ballroom-new-york-ny-6387baab.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Bowery+Ballroom+New+York+United+States+29+February+2020+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47069,9 +46286,6 @@
       "city": "Brooklyn",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2020/music-hall-of-williamsburg-brooklyn-ny-4b99a3c6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Music+Hall+of+Williamsburg+Brooklyn+United+States+28+February+2020+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47128,9 +46342,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2020/today-show-new-york-ny-3399b459.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Today+Show+New+York+United+States+26+February+2020+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47187,9 +46398,6 @@
       "city": "Washington",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2020/tiny-desk-concerts-washington-dc-399b9f3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Tiny+Desk+Concerts+Washington+United+States+25+February+2020+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47237,9 +46445,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2020/the-o2-arena-london-england-b98053a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+O2+Arena+London+United+Kingdom+18+February+2020+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47260,9 +46465,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2020/bbc-wogan-house-studios-london-england-b9811f6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+BBC+Wogan+House+Studios+London+United+Kingdom+14+February+2020+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47310,9 +46512,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/electric-ballroom-london-england-139b8141.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Electric+Ballroom+London+United+Kingdom+19+December+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47486,9 +46685,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/bbc-radio-1s-live-lounge-london-england-2b9b8896.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+BBC+Radio+1%27s+Live+Lounge+London+United+Kingdom+18+December+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47536,9 +46732,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/the-forum-inglewood-ca-6b9bbea6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Forum+Inglewood+United+States+13+December+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47703,9 +46896,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/the-late-late-show-with-james-corden-los-angeles-ca-63b10aff.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Late+Late+Show+with+James+Corden+Los+Angeles+United+States+12+December+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47753,9 +46943,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/james-cordens-carpool-karaoke-los-angeles-ca-33ba0055.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+James+Corden%27s+Carpool+Karaoke+Los+Angeles+United+States+11+December+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47776,9 +46963,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/the-late-late-show-with-james-corden-los-angeles-ca-739bba9d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Late+Late+Show+with+James+Corden+Los+Angeles+United+States+10+December+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47799,9 +46983,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/the-o2-arena-london-england-39a69e3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+O2+Arena+London+United+Kingdom+7+December+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47858,9 +47039,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/the-graham-norton-show-london-england-39a590f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Graham+Norton+Show+London+United+Kingdom+6+December+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47881,9 +47059,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/later-with-jools-holland-london-england-4b9ad74e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Later+With+Jools+Holland+London+United+Kingdom+21+November+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47913,9 +47088,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2019/saturday-night-live-new-york-ny-339a9879.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Saturday+Night+Live+New+York+United+States+16+November+2019+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -47945,9 +47117,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/the-forum-inglewood-ca-1beba5cc.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Forum+Inglewood+United+States+14+July+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -48139,9 +47308,6 @@
       "city": "Inglewood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/the-forum-inglewood-ca-73ebb2ed.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Forum+Inglewood+United+States+13+July+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -48306,9 +47472,6 @@
       "city": "San Jose",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/sap-center-at-san-jose-san-jose-ca-13ebb53d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+SAP+Center+at+San+Jose+San+Jose+United+States+11+July+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -48473,9 +47636,6 @@
       "city": "Sacramento",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/golden-1-center-sacramento-ca-13ea4d21.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Golden+1+Center+Sacramento+United+States+9+July+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -48640,9 +47800,6 @@
       "city": "Seattle",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/keyarena-seattle-wa-3ea4d23.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+KeyArena+Seattle+United+States+7+July+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -48807,9 +47964,6 @@
       "city": "Vancouver",
       "country": "Canada",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/rogers-arena-vancouver-bc-canada-33ea6491.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Rogers+Arena+Vancouver+Canada+6+July+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -48974,9 +48128,6 @@
       "city": "Denver",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/pepsi-center-denver-co-43ea772b.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Pepsi+Center+Denver+United+States+3+July+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -49141,9 +48292,6 @@
       "city": "St. Paul",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/xcel-energy-center-st-paul-mn-33ea7819.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Xcel+Energy+Center+St.+Paul+United+States+1+July+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -49308,9 +48456,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/united-center-chicago-il-73ea0a81.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+United+Center+Chicago+United+States+30+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -49475,9 +48620,6 @@
       "city": "Indianapolis",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/bankers-life-fieldhouse-indianapolis-in-13ea2121.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Bankers+Life+Fieldhouse+Indianapolis+United+States+27+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -49642,9 +48784,6 @@
       "city": "Detroit",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/little-caesars-arena-detroit-mi-6bea2aea.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Little+Caesars+Arena+Detroit+United+States+26+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -49809,9 +48948,6 @@
       "city": "Washington",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/capital-one-arena-washington-dc-13ea3995.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Capital+One+Arena+Washington+United+States+24+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -49976,9 +49112,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/madison-square-garden-new-york-ny-3beac830.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+22+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -50152,9 +49285,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/madison-square-garden-new-york-ny-2bead0e6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Madison+Square+Garden+New+York+United+States+21+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -50319,9 +49449,6 @@
       "city": "Boston",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/td-garden-boston-ma-4beae7aa.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+TD+Garden+Boston+United+States+18+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -50486,9 +49613,6 @@
       "city": "Toronto",
       "country": "Canada",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/air-canada-centre-toronto-on-canada-43eafb67.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Air+Canada+Centre+Toronto+Canada+16+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -50653,9 +49777,6 @@
       "city": "Philadelphia",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/wells-fargo-center-philadelphia-pa-3eafd8b.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wells+Fargo+Center+Philadelphia+United+States+15+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -50820,9 +49941,6 @@
       "city": "Hershey",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/hersheypark-stadium-hershey-pa-bea89d6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Hersheypark+Stadium+Hershey+United+States+14+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -50987,9 +50105,6 @@
       "city": "Nashville",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/bridgestone-arena-nashville-tn-43ea9777.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Bridgestone+Arena+Nashville+United+States+12+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -51154,9 +50269,6 @@
       "city": "Duluth",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/infinite-energy-arena-duluth-ga-33ea9cb5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Infinite+Energy+Arena+Duluth+United+States+11+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -51321,9 +50433,6 @@
       "city": "Sunrise",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/bbandt-center-sunrise-fl-4beab3ae.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+BB%26T+Center+Sunrise+United+States+9+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -51488,9 +50597,6 @@
       "city": "Houston",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/toyota-center-houston-tx-7bed622c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Toyota+Center+Houston+United+States+7+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -51655,9 +50761,6 @@
       "city": "Dallas",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/american-airlines-center-dallas-tx-63ed5297.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+American+Airlines+Center+Dallas+United+States+5+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -51822,9 +50925,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/palacio-de-los-deportes-mexico-city-mexico-73ed622d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Palacio+de+los+Deportes+Mexico+City+Mexico+2+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -51989,9 +51089,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/palacio-de-los-deportes-mexico-city-mexico-5bed7794.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Palacio+de+los+Deportes+Mexico+City+Mexico+1+June+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -52156,9 +51253,6 @@
       "city": "São Paulo",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/espaco-das-americas-sao-paulo-brazil-4bed0706.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Espa%C3%A7o+das+Am%C3%A9ricas+S%C3%A3o+Paulo+Brazil+29+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -52323,9 +51417,6 @@
       "city": "Rio de Janeiro",
       "country": "Brazil",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/jeunesse-arena-rio-de-janeiro-brazil-23ed188f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Jeunesse+Arena+Rio+de+Janeiro+Brazil+27+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -52490,9 +51581,6 @@
       "city": "Santiago",
       "country": "Chile",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/movistar-arena-santiago-chile-7bed2a50.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Movistar+Arena+Santiago+Chile+25+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -52657,9 +51745,6 @@
       "city": "Tortuguitas",
       "country": "Argentina",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/directv-arena-tortuguitas-argentina-bed358e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+DirecTV+Arena+Tortuguitas+Argentina+23+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -52824,9 +51909,6 @@
       "city": "Chiba",
       "country": "Japan",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/hall-9-10-11-chiba-japan-3ed89ff.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Hall+9-10-11+Chiba+Japan+12+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -52991,9 +52073,6 @@
       "city": "Kobe",
       "country": "Japan",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/world-kinen-hall-kobe-japan-43ed9723.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+WORLD+Kinen+Hall+Kobe+Japan+10+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -53158,9 +52237,6 @@
       "city": "Bangkok",
       "country": "Thailand",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/impact-arena-muang-thong-thani-bangkok-thailand-73edba31.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+IMPACT+Arena%2C+Muang+Thong+Thani+Bangkok+Thailand+7+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -53325,9 +52401,6 @@
       "city": "Wan Chai",
       "country": "Hong Kong SAR China",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/hong-kong-convention-and-exhibition-centre-wan-chai-hong-kong-sar-china-3bec485c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Hong+Kong+Convention+and+Exhibition+Centre+Wan+Chai+Hong+Kong+SAR+China+5+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -53492,9 +52565,6 @@
       "city": "Singapore",
       "country": "Singapore",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/singapore-indoor-stadium-singapore-singapore-3ec5907.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Singapore+Indoor+Stadium+Singapore+Singapore+3+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -53659,9 +52729,6 @@
       "city": "Pasay City",
       "country": "Philippines",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/mall-of-asia-arena-pasay-city-philippines-5bec6f48.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Mall+of+Asia+Arena+Pasay+City+Philippines+1+May+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -53826,9 +52893,6 @@
       "city": "Brisbane",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/brisbane-entertainment-centre-brisbane-australia-6bec0aa6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Brisbane+Entertainment+Centre+Brisbane+Australia+28+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -53993,9 +53057,6 @@
       "city": "Sydney",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/qudos-bank-arena-sydney-australia-2bec082e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Qudos+Bank+Arena+Sydney+Australia+27+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -54169,9 +53230,6 @@
       "city": "Melbourne",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/hisense-arena-melbourne-australia-6bec26de.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Hisense+Arena+Melbourne+Australia+24+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -54345,9 +53403,6 @@
       "city": "Perth",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/perth-arena-perth-australia-13ec3da9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Perth+Arena+Perth+Australia+21+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -54512,9 +53567,6 @@
       "city": "Dublin",
       "country": "Ireland",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/3arena-dublin-ireland-63ecea0b.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+3Arena+Dublin+Ireland+16+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -54679,9 +53731,6 @@
       "city": "Glasgow",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/the-sse-hydro-glasgow-scotland-33ecf4f5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+SSE+Hydro+Glasgow+United+Kingdom+14+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -54846,9 +53895,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/the-o2-arena-london-england-43ecff37.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+O2+Arena+London+United+Kingdom+12+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -55013,9 +54059,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/the-o2-arena-london-england-33ec88c9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+O2+Arena+London+United+Kingdom+11+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -55180,9 +54223,6 @@
       "city": "Manchester",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/manchester-arena-manchester-england-2bec984e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Manchester+Arena+Manchester+United+Kingdom+9+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -55347,9 +54387,6 @@
       "city": "Birmingham",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/genting-arena-birmingham-england-6beca6fa.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Genting+Arena+Birmingham+United+Kingdom+7+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -55514,9 +54551,6 @@
       "city": "Mannheim",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/sap-arena-mannheim-germany-7becae30.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+SAP+Arena+Mannheim+Germany+5+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -55681,9 +54715,6 @@
       "city": "Casalecchio di Reno",
       "country": "Italy",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/unipol-arena-casalecchio-di-reno-italy-1becb980.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Unipol+Arena+Casalecchio+di+Reno+Italy+4+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -55848,9 +54879,6 @@
       "city": "Assago",
       "country": "Italy",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/mediolanum-forum-di-assago-assago-italy-13ef4595.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Mediolanum+Forum+di+Assago+Assago+Italy+2+April+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -56015,9 +55043,6 @@
       "city": "Madrid",
       "country": "Spain",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/wizink-center-madrid-spain-63ef5adb.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+WiZink+Center+Madrid+Spain+31+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -56182,9 +55207,6 @@
       "city": "Barcelona",
       "country": "Spain",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/palau-sant-jordi-barcelona-spain-bef613e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Palau+Sant+Jordi+Barcelona+Spain+30+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -56349,9 +55371,6 @@
       "city": "Munich",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/olympiahalle-munich-germany-2bef78ea.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Olympiahalle+Munich+Germany+27+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -56516,9 +55535,6 @@
       "city": "Hamburg",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/barclaycard-arena-hamburg-germany-53ef079d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Barclaycard+Arena+Hamburg+Germany+25+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -56683,9 +55699,6 @@
       "city": "Oberhausen",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/konig-pilsener-arena-oberhausen-germany-bef0db2.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+K%C3%B6nig-Pilsener-Arena+Oberhausen+Germany+24+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -56850,9 +55863,6 @@
       "city": "Oslo",
       "country": "Norway",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/oslo-spektrum-oslo-norway-7bef2ab8.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Oslo+Spektrum+Oslo+Norway+21+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -57026,9 +56036,6 @@
       "city": "Copenhagen",
       "country": "Denmark",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/royal-arena-copenhagen-denmark-5bef2fa8.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Royal+Arena+Copenhagen+Denmark+19+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -57202,9 +56209,6 @@
       "city": "Stockholm",
       "country": "Sweden",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/ericsson-globe-stockholm-sweden-43ef3faf.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Ericsson+Globe+Stockholm+Sweden+18+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -57369,9 +56373,6 @@
       "city": "Merksem",
       "country": "Belgium",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/sportpaleis-merksem-belgium-23efd093.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Sportpaleis+Merksem+Belgium+16+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -57536,9 +56537,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/ziggo-dome-amsterdam-netherlands-2befdcce.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Ziggo+Dome+Amsterdam+Netherlands+14+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -57703,9 +56701,6 @@
       "city": "Paris",
       "country": "France",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/accorhotels-arena-paris-france-3befe4e0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+AccorHotels+Arena+Paris+France+13+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -57870,9 +56865,6 @@
       "city": "Münchenstein",
       "country": "Switzerland",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2018/st-jakobshalle-munchenstein-switzerland-13eff5c5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+St.+Jakobshalle+M%C3%BCnchenstein+Switzerland+11+March+2018+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58037,9 +57029,6 @@
       "city": "Tokyo",
       "country": "Japan",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/ex-theater-roppongi-tokyo-japan-63e05a37.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+EX+THEATER+ROPPONGI+Tokyo+Japan+8+December+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58186,9 +57175,6 @@
       "city": "Tokyo",
       "country": "Japan",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/ex-theater-roppongi-tokyo-japan-7be05a30.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+EX+THEATER+ROPPONGI+Tokyo+Japan+7+December+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58326,9 +57312,6 @@
       "city": "Auckland",
       "country": "New Zealand",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/spark-arena-auckland-new-zealand-7be002c4.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Spark+Arena+Auckland+New+Zealand+2+December+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58475,9 +57458,6 @@
       "city": "Melbourne",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/forum-theatre-melbourne-australia-73e00ea9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Forum+Theatre+Melbourne+Australia+30+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58624,9 +57604,6 @@
       "city": "Sydney",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/the-star-event-centre-sydney-australia-4be0273e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Star+Event+Centre+Sydney+Australia+28+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58647,9 +57624,6 @@
       "city": "Sydney",
       "country": "Australia",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/enmore-theatre-sydney-australia-73e036d5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Enmore+Theatre+Sydney+Australia+26+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58787,9 +57761,6 @@
       "city": "Queenstown",
       "country": "Singapore",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/the-star-theatre-queenstown-singapore-63e0c67f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Star+Theatre+Queenstown+Singapore+23+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58927,9 +57898,6 @@
       "city": "Shanghai",
       "country": "China",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/mercedes-benz-arena-shanghai-china-6be036de.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Mercedes-Benz+Arena+Shanghai+China+20+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58959,9 +57927,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/the-x-factor-london-england-1be0953c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+X+Factor+London+United+Kingdom+11+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -58982,9 +57947,6 @@
       "city": "Milan",
       "country": "Italy",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/alcatraz-milan-italy-7be09eac.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Alcatraz+Milan+Italy+10+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -59131,9 +58093,6 @@
       "city": "Milan",
       "country": "Italy",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/x-factor-milan-italy-73e09ea1.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+X+Factor+Milan+Italy+9+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -59154,9 +58113,6 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/afas-live-amsterdam-netherlands-3e0addf.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+AFAS+Live+Amsterdam+Netherlands+8+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -59303,9 +58259,6 @@
       "city": "Berlin",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/tempodrom-berlin-germany-4be0bfee.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Tempodrom+Berlin+Germany+7+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -59443,9 +58396,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/grosvenor-house-hotel-london-england-6be0aa5e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Grosvenor+House+Hotel+London+United+Kingdom+6+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -59466,9 +58416,6 @@
       "city": "Stockholm",
       "country": "Sweden",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/arenan-stockholm-sweden-63e34e57.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Arenan+Stockholm+Sweden+5+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -59597,9 +58544,6 @@
       "city": "Glasgow",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/sec-armadillo-glasgow-scotland-be351c2.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+SEC+Armadillo+Glasgow+United+Kingdom+2+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -59737,9 +58681,6 @@
       "city": "Manchester",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/o2-apollo-manchester-manchester-england-3be368b8.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+O2+Apollo+Manchester+Manchester+United+Kingdom+1+November+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -59886,9 +58827,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/eventim-apollo-london-england-be379f6.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Eventim+Apollo+London+United+Kingdom+30+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -60035,9 +58973,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/eventim-apollo-london-england-be37da2.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Eventim+Apollo+London+United+Kingdom+29+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -60184,9 +59119,6 @@
       "city": "Cologne",
       "country": "Germany",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/palladium-cologne-germany-6be3260a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Palladium+Cologne+Germany+27+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -60333,9 +59265,6 @@
       "city": "Paris",
       "country": "France",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/lolympia-bruno-coquatrix-paris-france-7be31ee0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+L%27Olympia+Bruno+Coquatrix+Paris+France+25+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -60473,9 +59402,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/hollywood-bowl-los-angeles-ca-2be3305e.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Hollywood+Bowl+Los+Angeles+United+States+21+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -60541,9 +59467,6 @@
       "city": "Phoenix",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/comerica-theatre-phoenix-az-be3e542.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Comerica+Theatre+Phoenix+United+States+14+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -60672,9 +59595,6 @@
       "city": "Austin",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/acl-live-at-the-moody-theater-austin-tx-33e3ec61.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+ACL+Live+at+The+Moody+Theater+Austin+United+States+11+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -60821,9 +59741,6 @@
       "city": "Irving",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/the-pavilion-irving-tx-23e3fc3f.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Pavilion+Irving+United+States+10+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -60961,9 +59878,6 @@
       "city": "Atlanta",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/coca-cola-roxy-atlanta-ga-33e3fc39.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Coca-Cola+Roxy+Atlanta+United+States+8+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -61110,9 +60024,6 @@
       "city": "Upper Darby",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/tower-theatre-upper-darby-pa-33e3a061.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Tower+Theatre+Upper+Darby+United+States+5+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -61259,9 +60170,6 @@
       "city": "Toronto",
       "country": "Canada",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/massey-hall-toronto-on-canada-23e3980b.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Massey+Hall+Toronto+Canada+4+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -61399,9 +60307,6 @@
       "city": "Washington",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/dar-constitution-hall-washington-dc-3e3bdd3.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+D.A.R.+Constitution+Hall+Washington+United+States+1+October+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -61539,9 +60444,6 @@
       "city": "Boston",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/wang-theatre-boston-ma-13e3bddd.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Wang+Theatre+Boston+United+States+30+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -61679,9 +60581,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/radio-city-music-hall-new-york-ny-53e24fd9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Radio+City+Music+Hall+New+York+United+States+28+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -61819,9 +60718,6 @@
       "city": "Chicago",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/the-chicago-theatre-chicago-il-53e24f3d.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Chicago+Theatre+Chicago+United+States+26+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -61959,9 +60855,6 @@
       "city": "Nashville",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/ryman-auditorium-nashville-tn-be26922.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Ryman+Auditorium+Nashville+United+States+25+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62099,9 +60992,6 @@
       "city": "Las Vegas",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/t-mobile-arena-las-vegas-nv-63e20257.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+T-Mobile+Arena+Las+Vegas+United+States+22+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62158,9 +61048,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/greek-theatre-los-angeles-ca-43e213f7.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Greek+Theatre+Los+Angeles+United+States+20+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62298,9 +61185,6 @@
       "city": "San Francisco",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/masonic-auditorium-san-francisco-ca-5be213f0.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Masonic+Auditorium+San+Francisco+United+States+19+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62438,9 +61322,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/clive-davis-theater-los-angeles-ca-6be25e46.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Clive+Davis+Theater+Los+Angeles+United+States+15+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62461,9 +61342,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/bbc-radio-1s-live-lounge-london-england-23e23483.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+BBC+Radio+1%27s+Live+Lounge+London+United+Kingdom+10+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62511,9 +61389,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/novas-red-room-los-angeles-los-angeles-ca-2b5b241a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Nova%E2%80%99s+Red+Room%2C+Los+Angeles+Los+Angeles+United+States+8+September+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62570,9 +61445,6 @@
       "city": "Salford",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/bbc-studios-salford-england-33e358c5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+BBC+Studios+Salford+United+Kingdom+30+August+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62692,9 +61564,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/central-hall-westminster-london-england-2be4a0de.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Central+Hall+Westminster+London+United+Kingdom+8+June+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62715,9 +61584,6 @@
       "city": "Mexico City",
       "country": "Mexico",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/lunario-del-auditorio-nacional-mexico-city-mexico-3e73daf.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Lunario+del+Auditorio+Nacional+Mexico+City+Mexico+23+May+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62774,9 +61640,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/james-cordens-carpool-karaoke-los-angeles-ca-7be88e08.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+James+Corden%27s+Carpool+Karaoke+Los+Angeles+United+States+19+May+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62833,9 +61696,6 @@
       "city": "West Hollywood",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/troubadour-west-hollywood-ca-3be7d81c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Troubadour+West+Hollywood+United+States+19+May+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -62973,9 +61833,6 @@
       "city": "Los Angeles",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/the-late-late-show-with-james-corden-los-angeles-ca-be7e96a.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Late+Late+Show+with+James+Corden+Los+Angeles+United+States+15+May+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -63023,9 +61880,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/the-garage-london-england-5be7833c.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Garage+London+United+Kingdom+13+May+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -63145,9 +61999,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/the-one-show-london-england-53e78ba5.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+One+Show+London+United+Kingdom+12+May+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -63168,9 +62019,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/rockefeller-plaza-new-york-ny-43e7a38b.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Rockefeller+Plaza+New+York+United+States+9+May+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -63218,9 +62066,6 @@
       "city": "Brooklyn",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/rough-trade-nyc-brooklyn-ny-5be7a778.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Rough+Trade+NYC+Brooklyn+United+States+8+May+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -63268,9 +62113,6 @@
       "city": "Paris",
       "country": "France",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/quotidien-paris-france-63e672cb.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Quotidien+Paris+France+26+April+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -63291,9 +62133,6 @@
       "city": "London",
       "country": "United Kingdom",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/the-graham-norton-show-london-england-73e672f9.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+The+Graham+Norton+Show+London+United+Kingdom+20+April+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
@@ -63314,9 +62153,6 @@
       "city": "New York",
       "country": "United States",
       "setlistUrl": "https://www.setlist.fm/setlist/harry-styles/2017/saturday-night-live-new-york-ny-6be6ce86.html",
-      "searches": {
-        "photos": "https://www.google.com/search?tbm=isch&q=Harry+Styles+Saturday+Night+Live+New+York+United+States+15+April+2017+concert+photos"
-      },
       "performanceSearches": [
         {
           "setIndex": 0,
