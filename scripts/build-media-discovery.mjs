@@ -132,7 +132,7 @@ async function main() {
         0,
       ),
     },
-    note: "Each YouTube link searches one song with the exact phrases 'harry styles' and 'live', followed by venue, city, and date. Search links are discovery shortcuts, not verified media records or permission to reuse results.",
+    note: "Each YouTube link searches 'harry styles live', followed by one song, city, venue, and date. Search links are discovery shortcuts, not verified media records or permission to reuse results.",
     concerts,
   };
   const temporaryPath = `${outputPath}.tmp`;

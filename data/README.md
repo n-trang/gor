@@ -22,8 +22,8 @@ before publishing or using the data commercially.
 Run `node scripts/build-media-discovery.mjs` after fetching setlists to create
 `harry-styles-media-discovery.json`, containing one YouTube search per song
 performance and one photo-search link per concert. YouTube query terms follow
-the requested pattern: song name, the exact phrases `"harry styles"` and
-`"live"`, venue name, city name, then date.
+the requested pattern: `harry styles live`, song name, city name, venue
+(stadium) name, then date.
 Tape tracks and song entries without a title are excluded from
 live-performance searches; their counts are recorded in the discovery file.
 These are discovery shortcuts, not verified media. The

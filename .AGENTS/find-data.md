@@ -8,5 +8,4 @@ Note: API limit is - Rate limit max. 2.0/second and max. 1440/DAY.
 
 3. YouTube search:
 - Search by performance of EACH song (not each concert)
-- Search querries: song name + "harry styles live" stadium name + date
--try
+- Search querries: harry styles live + song name + city + stadium name + date

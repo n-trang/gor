@@ -1,5 +1,5 @@
 export const YOUTUBE_SEARCH_QUERY_TEMPLATE =
-  '{song name} "harry styles" "live" {venue name} {city name} {date}';
+  "harry styles live {song name} {city name} {stadium name} {date}";
 
 export function formatSetlistDate(value) {
   const match = /^(\d{2})-(\d{2})-(\d{4})$/.exec(value);
@@ -16,11 +16,10 @@ export function formatSetlistDate(value) {
 
 export function buildYouTubeSearchQuery(songName, venueName, cityName, eventDate) {
   return [
+    "harry styles live",
     songName.trim(),
-    '"harry styles"',
-    '"live"',
-    venueName.trim(),
     cityName.trim(),
+    venueName.trim(),
     formatSetlistDate(eventDate),
   ]
     .filter(Boolean)
