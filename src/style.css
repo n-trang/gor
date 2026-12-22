@@ -78,6 +78,54 @@ select {
   margin: 0 auto;
 }
 
+.home-topbar {
+  padding: 0 max(24px, calc((100% - 1180px) / 2));
+}
+
+.home-archive-link {
+  text-decoration: none;
+}
+
+.home-archive-link:hover {
+  color: var(--primary);
+}
+
+.home-main {
+  display: grid;
+  min-height: calc(100vh - 60px);
+  place-items: center;
+  padding: 32px 24px;
+}
+
+.home-pick-button {
+  min-height: 56px;
+  padding: 0 24px;
+  border: 1px solid var(--primary-dark);
+  background: var(--primary-dark);
+  color: var(--paper);
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.home-pick-button:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: var(--primary);
+}
+
+.home-pick-button:disabled {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+.home-status {
+  position: absolute;
+  top: calc(50% + 50px);
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
 .eyebrow {
   margin: 0 0 10px;
 }

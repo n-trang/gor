@@ -45,10 +45,11 @@ leave the media hosted by its creator.
 ## Minimal UI
 
 Run `npm run dev` for the local proof of concept or `npm run build` to validate
-and build it. The startup/build step stages the three JSON files into the
-ignored `public/data` directory. The UI supports visible year
-filters with counts, randomly selecting a concert from the current results,
-setlist inspection, and per-song YouTube search links.
+and build it. The startup/build step stages the setlist and YouTube discovery
+JSON files into the ignored `public/data` directory. The home page offers a
+single random-concert picker; the full archive, with year filters, concert
+selection, setlist inspection, and per-song YouTube search links, is available
+at `archive.html`.
 
 I’ll map the app’s parts, data flow, and user-facing behavior into a product-oriented overview.
 
@@ -171,22 +172,17 @@ There is no database or server-side application state. The browser holds everyth
 
 ## 4. UI structure
 
-The current page is divided into:
+The home page keeps the main action focused:
 
-- A top header with the archive name and Trim UI control
+- One button picks a random concert and opens it in the full archive.
+- A secondary link opens the archive directly.
+
+The secondary archive page contains:
+
 - A year-filter and concert list panel
-- A selected-concert detail panel
-- A setlist
-- A footer
-
-Recently removed areas include:
-
-- The large introductory banner
-- The data-quality dashboard
-- The concert search field
-- The media section and curated media catalog
-
-This is why the workspace now appears as a more direct split between browsing and details.
+- A selected-concert detail panel and setlist
+- Per-song YouTube search links
+- A Trim UI control
 
 ---
 

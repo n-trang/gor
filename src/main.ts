@@ -241,7 +241,7 @@ if (!app) throw new Error("App root element was not found.");
 
 app.innerHTML = `
   <header class="topbar" data-ui-block="topbar">
-    <a class="brand" href="#" aria-label="Harry Styles concert archive home">HS <span>/</span> LIVE</a>
+    <a class="brand" href="./" aria-label="Back to random concert picker">HS <span>/</span> LIVE</a>
     <button id="trim-ui-button" class="topbar-note trim-ui-button" type="button">Trim UI</button>
   </header>
   <main class="page">
@@ -272,7 +272,7 @@ app.innerHTML = `
   </main>
   <footer class="footer" data-ui-block="footer">
     <span>Setlist records are sourced from setlist.fm.</span>
-    <span>Videos and photos remain on their original platforms.</span>
+    <span>YouTube searches open on YouTube.</span>
   </footer>
 `;
 
@@ -608,7 +608,10 @@ async function main() {
     throw new Error(`Loaded ${concerts.length} setlists, but the API dataset reports ${apiTotal}.`);
   }
 
-  selectedId = concerts[0]?.id ?? "";
+  selectedId =
+    new URLSearchParams(window.location.search).get("concertId") ??
+    concerts[0]?.id ??
+    "";
   renderYearFilters();
   randomButton?.addEventListener("click", pickRandomConcert);
   render();
