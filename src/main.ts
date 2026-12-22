@@ -681,9 +681,9 @@ function renderError(error: unknown) {
 
 async function main() {
   const [rawDataset, rawDiscovery, rawMedia] = await Promise.all([
-    fetchJson("/data/harry-styles-setlists.json"),
-    fetchJson("/data/harry-styles-media-discovery.json"),
-    fetchJson("/data/harry-styles-media.json"),
+    fetchJson(`${import.meta.env.BASE_URL}data/harry-styles-setlists.json`),
+    fetchJson(`${import.meta.env.BASE_URL}data/harry-styles-media-discovery.json`),
+    fetchJson(`${import.meta.env.BASE_URL}data/harry-styles-media.json`),
   ]);
   const dataset = validateSetlistData(rawDataset);
   concerts = dataset.concerts;
