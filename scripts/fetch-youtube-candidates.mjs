@@ -8,8 +8,8 @@ import {
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const keyPath = resolve(projectRoot, ".env.youtube.local");
-const sourcePath = resolve(projectRoot, "data/harry-styles-setlists.json");
-const outputPath = resolve(projectRoot, "data/harry-styles-youtube-candidates.json");
+const sourcePath = resolve(projectRoot, "data/gorillaz-setlists.json");
+const outputPath = resolve(projectRoot, "data/gorillaz-youtube-candidates.json");
 const dailySearchLimit = 90;
 
 const delay = (milliseconds) =>
@@ -224,7 +224,7 @@ async function main() {
       searchType: "song_performance",
       youtubeQueryTemplate: YOUTUBE_SEARCH_QUERY_TEMPLATE,
       source: {
-        file: "harry-styles-setlists.json",
+        file: "gorillaz-setlists.json",
         totalConcerts: source.total,
         totalSongPerformances: performances.length,
       },

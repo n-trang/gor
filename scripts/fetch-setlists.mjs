@@ -3,15 +3,15 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const artist = {
-  name: "Harry Styles",
-  mbid: "7eb1ce54-a355-41f9-8d68-e018b096d427",
+  name: "Gorillaz",
+  mbid: "e21857d5-3256-4547-afb3-4b6ded592596",
 };
 const endpoint = `https://api.setlist.fm/rest/1.0/artist/${artist.mbid}/setlists`;
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const envPath = resolve(projectRoot, ".env.local");
 const outputPath = resolve(
   projectRoot,
-  "data/harry-styles-setlists.json",
+  "data/gorillaz-setlists.json",
 );
 
 const delay = (milliseconds) =>

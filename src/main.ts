@@ -241,7 +241,7 @@ if (!app) throw new Error("App root element was not found.");
 
 app.innerHTML = `
   <header class="topbar">
-    <a class="brand" href="./" aria-label="Harry Styles concert archive home">HS <span>/</span> LIVE</a>
+    <a class="brand" href="./" aria-label="Gorillaz concert archive home">GZ <span>/</span> LIVE</a>
   </header>
   <main class="page">
     <section class="workspace" aria-label="Concert archive">
@@ -502,8 +502,8 @@ function renderError(error: unknown) {
 
 async function main() {
   const [rawDataset, rawDiscovery] = await Promise.all([
-    fetchJson(`${import.meta.env.BASE_URL}data/harry-styles-setlists.json`),
-    fetchJson(`${import.meta.env.BASE_URL}data/harry-styles-media-discovery.json`),
+    fetchJson(`${import.meta.env.BASE_URL}data/gorillaz-setlists.json`),
+    fetchJson(`${import.meta.env.BASE_URL}data/gorillaz-media-discovery.json`),
   ]);
   const dataset = validateSetlistData(rawDataset);
   concerts = dataset.concerts;

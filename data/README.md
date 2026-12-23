@@ -1,7 +1,10 @@
-# Harry Styles Concert Archive
+# Gorillaz Concert Archive
 
-A lightweight browser app for browsing Harry Styles concert setlists. It uses
+A lightweight browser app for browsing Gorillaz concert setlists. It uses
 static JSON data and has no application backend.
+
+The starter data files are empty until you run the setlist fetch and media
+discovery scripts.
 
 ## What the UI does
 
@@ -18,11 +21,11 @@ they are not verified recordings or permission to reuse media.
 
 ## Data files
 
-- `harry-styles-setlists.json` contains the complete setlist.fm response and
+- `gorillaz-setlists.json` contains the complete setlist.fm response and
   metadata about when it was fetched.
-- `harry-styles-media-discovery.json` contains generated YouTube search URLs
+- `gorillaz-media-discovery.json` contains generated YouTube search URLs
   indexed by concert and song position.
-- `harry-styles-youtube-candidates.json` is an optional output from the
+- `gorillaz-youtube-candidates.json` is an optional output from the
   YouTube Data API candidate collector. It is not loaded by the UI and its
   results are unverified.
 
@@ -49,7 +52,7 @@ The first command fetches all pages from the setlist.fm artist-setlists API.
 It writes the dataset only when the number of fetched records matches the API's
 reported total. The second command builds one YouTube search per named,
 non-tape song performance, using the query format
-`Harry Styles {song name} {city} {year}`.
+`Gorillaz {song name} {city} {year} (Live)`.
 
 Requests are paginated and spaced 550 ms apart. The setlist collector retries
 rate-limit and server errors up to three times. API keys in `.env.local` are
@@ -82,7 +85,7 @@ Run the collector with:
 node scripts/fetch-youtube-candidates.mjs
 ```
 
-It saves progress to `data/harry-styles-youtube-candidates.json` and resumes
+It saves progress to `data/gorillaz-youtube-candidates.json` and resumes
 unfinished searches on later runs. It limits itself to 90 search calls per
 Pacific Time day; `--limit=N` can lower the number used in one run. Results
 contain candidate metadata and links only. The script does not download video

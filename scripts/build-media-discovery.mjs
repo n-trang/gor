@@ -7,8 +7,8 @@ import {
 } from "./youtube-search-query.mjs";
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const inputPath = resolve(projectRoot, "data/harry-styles-setlists.json");
-const outputPath = resolve(projectRoot, "data/harry-styles-media-discovery.json");
+const inputPath = resolve(projectRoot, "data/gorillaz-setlists.json");
+const outputPath = resolve(projectRoot, "data/gorillaz-media-discovery.json");
 
 function createSearchUrl(baseUrl, query, queryParam = "q") {
   const url = new URL(baseUrl);
@@ -80,7 +80,7 @@ async function main() {
     schemaVersion: 1,
     generatedAt: new Date().toISOString(),
     source: {
-      file: "harry-styles-setlists.json",
+      file: "gorillaz-setlists.json",
       totalConcerts: source.total,
       youtubeQueryTemplate: YOUTUBE_SEARCH_QUERY_TEMPLATE,
       totalSongPerformances: concerts.reduce(
@@ -116,7 +116,7 @@ async function main() {
         0,
       ),
     },
-    note: "Each YouTube link searches 'Harry Styles', followed by one song, city, and year. Search links are discovery shortcuts, not verified media records or permission to reuse results.",
+    note: "Each YouTube link searches 'Gorillaz', followed by one song, city, year, and '(Live)'. Search links are discovery shortcuts, not verified media records or permission to reuse results.",
     concerts,
   };
   const temporaryPath = `${outputPath}.tmp`;

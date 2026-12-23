@@ -20,22 +20,23 @@ npm run build
 npm run preview
 ```
 
-## Build an archive for another artist
+## Current artist: Gorillaz
 
-The project is currently configured for Harry Styles; it does not yet have a
-single artist setting. To create your own version, fork or clone the repository
-and update the artist-specific values below. The data filenames are currently
-hard-coded, so keep their existing names for the simplest setup.
+The project is configured for Gorillaz. The starter dataset is empty; fetch
+the artist's setlists before exploring or publishing the archive.
+
+To configure a different artist, fork or clone the repository and update the
+artist-specific values below:
 
 1. **Find the artist's setlist.fm MBID.** Confirm it identifies the correct
    artist, not another artist with a similar name.
 2. **Configure setlist collection** in `scripts/fetch-setlists.mjs`. Replace
    the artist name and MBID in the `artist` object. Keep the output path
-   `data/harry-styles-setlists.json` unchanged unless you also update every
+   `data/gorillaz-setlists.json` unchanged unless you also update every
    reference to that file in the project.
 3. **Configure YouTube searches** in `scripts/youtube-search-query.mjs`.
-   Replace the `Harry Styles` search prefix and update the template to match
-   your artist. For example:
+   Replace the `Gorillaz` search prefix and update the template to match your
+   artist. For example:
 
    ```text
    Artist Name {song name} {city name} {year}
@@ -68,7 +69,7 @@ hard-coded, so keep their existing names for the simplest setup.
    deployable static site is written to `dist/`.
 
 The app and scripts load the setlist and discovery files by their current
-Harry Styles filenames. If you choose new filenames, update the paths together
+Gorillaz filenames. If you choose new filenames, update the paths together
 in `scripts/build-media-discovery.mjs`, `scripts/stage-ui-data.mjs`,
 `src/main.ts`, and `scripts/fetch-youtube-candidates.mjs` (the last is optional).
 The optional YouTube candidate collector also uses artist-specific output
