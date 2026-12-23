@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 const projectRoot = fileURLToPath(new URL(".", import.meta.url));
 
 export default defineConfig(({ command }) => ({
-  base: command === "build" ? "/tpwk/" : "/",
+  base: command === "build" ? "/gor/" : "/",
   build: {
     rollupOptions: {
       input: {
