@@ -255,7 +255,7 @@ app.innerHTML = isArchivePage
     </section>
   </main>
   <footer class="footer">
-    <span>Huge thanks to the awesome fanbase, and Mr. AI. Made by <a href="https://n-trang.github.io/">ndtt</a>.</span>
+    <span>Huge thanks to the awesome fanbase! Made by <a href="https://n-trang.github.io/">ndtt</a> and Mr.AI :)</span>
   </footer>
 `
   : `
@@ -274,7 +274,7 @@ app.innerHTML = isArchivePage
     </section>
   </main>
   <footer class="footer">
-    <span>Huge thanks to the awesome fanbase, and Mr. AI. Made by <a href="https://n-trang.github.io/">ndtt</a>.</span>
+    <span>Huge thanks to the awesome fanbase! Made by <a href="https://n-trang.github.io/">ndtt</a> and Mr.AI.</span>
   </footer>
 `;
 
