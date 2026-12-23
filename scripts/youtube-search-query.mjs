@@ -1,26 +1,13 @@
 export const YOUTUBE_SEARCH_QUERY_TEMPLATE =
-  "harry styles live {song name} {city name} {stadium name} {date}";
+  "Harry Styles {song name} {city name} {year}";
 
-export function formatSetlistDate(value) {
-  const match = /^(\d{2})-(\d{2})-(\d{4})$/.exec(value);
-  if (!match) return value;
-
-  const [, day, month, year] = match;
-  return new Intl.DateTimeFormat("en-GB", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-    timeZone: "UTC",
-  }).format(new Date(Date.UTC(Number(year), Number(month) - 1, Number(day))));
-}
-
-export function buildYouTubeSearchQuery(songName, venueName, cityName, eventDate) {
+export function buildYouTubeSearchQuery(songName, cityName, eventDate) {
+  const dateMatch = /^(\d{2})-(\d{2})-(\d{4})$/.exec(eventDate);
   return [
-    "harry styles live",
+    "Harry Styles",
     songName.trim(),
     cityName.trim(),
-    venueName.trim(),
-    formatSetlistDate(eventDate),
+    dateMatch?.[3] ?? "",
   ]
     .filter(Boolean)
     .join(" ");

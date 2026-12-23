@@ -137,7 +137,6 @@ function buildPerformances(setlists) {
             setlistUrl: setlist.url ?? null,
             query: buildYouTubeSearchQuery(
               songName,
-              venue,
               city,
               setlist.eventDate ?? "",
             ),

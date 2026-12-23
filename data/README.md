@@ -1,234 +1,110 @@
-# Harry Styles concert data
+# Harry Styles Concert Archive
 
-Paste your API key after `SETLISTFM_API_KEY=` in the workspace-root
-`.env.local` file, then run `node scripts/fetch-setlists.mjs` to fetch all pages
-from the setlist.fm artist-setlists API. The collector writes
-`harry-styles-setlists.json` only after it has fetched the number of records
-reported by the API. `.env.local` is excluded by `.gitignore`.
-Requests are paginated and spaced 550 ms apart to stay below the API's 2
-requests/second and 1,440 requests/day limits.
+A lightweight browser app for browsing Harry Styles concert setlists. It uses
+static JSON data and has no application backend.
 
-The dataset keeps each setlist.fm setlist object intact in `setlists`, including
-its date, venue and city, tour, song sets, source URL, and setlist/version IDs.
-Keeping the source shape avoids losing details such as encore boundaries,
-cover credits, or song notes. The root metadata records the artist, API source,
-fetch time, total, and page size.
+## What the UI does
 
-This is setlist data only; the API does not provide a gallery of fan photos or
-videos. Media should be collected as separately attributed links to their
-original platforms. Check the [setlist.fm API terms](https://www.setlist.fm/help/api-terms)
-before publishing or using the data commercially.
+The home page displays concerts sorted newest first. Users can:
 
-Run `node scripts/build-media-discovery.mjs` after fetching setlists to create
-`harry-styles-media-discovery.json`, containing one YouTube search per song
-performance. YouTube query terms follow
-the requested pattern: `harry styles live`, song name, city name, venue
-(stadium) name, then date.
-Tape tracks and song entries without a title are excluded from
-live-performance searches; their counts are recorded in the discovery file.
-These are discovery shortcuts, not verified media records or permission to reuse results.
+- Filter the list by year.
+- Select a concert to inspect its venue, date, tour, source, and setlist.
+- Open a YouTube search for an eligible song performance.
+- Pick a random concert from the currently displayed results.
 
-For automated video discovery, enable YouTube Data API v3 in a Google Cloud
-project, paste its restricted API key into `.env.youtube.local`, and run
-`node scripts/fetch-youtube-candidates.mjs`. Run it with `--dry-run` first to
-see the remaining work without reading a key or sending requests. YouTube's default quota permits
-100 `search.list` calls per day; this collector caps itself at 90 and records
-progress so it can resume on later days. The current archive's exact number of
-searches is recorded in `harry-styles-media-discovery.json`; tape tracks are
-excluded because they are not Harry Styles live performances. Search results
-are unverified candidates, not confirmed concert footage or permission to
-republish.
-The collector stores YouTube IDs, metadata, and links only; it never downloads
-video streams or saves recordings locally. Use links or YouTube embeds, and
-leave the media hosted by its creator.
+The random picker selects from the active year filter. Tape tracks and unnamed
+songs do not get YouTube search links. Search links are discovery shortcuts;
+they are not verified recordings or permission to reuse media.
 
-## Minimal UI
+## Data files
 
-Run `npm run dev` for the local proof of concept or `npm run build` to validate
-and build it. The startup/build step stages the setlist and YouTube discovery
-JSON files into the ignored `public/data` directory. The home page offers a
-single random-concert picker; the full archive, with year filters, concert
-selection, setlist inspection, and per-song YouTube search links, is available
-at `archive.html`.
+- `harry-styles-setlists.json` contains the complete setlist.fm response and
+  metadata about when it was fetched.
+- `harry-styles-media-discovery.json` contains generated YouTube search URLs
+  indexed by concert and song position.
+- `harry-styles-youtube-candidates.json` is an optional output from the
+  YouTube Data API candidate collector. It is not loaded by the UI and its
+  results are unverified.
 
-I’ll map the app’s parts, data flow, and user-facing behavior into a product-oriented overview.
+The UI loads the first two files. `npm run dev` and `npm run build` run
+`scripts/stage-ui-data.mjs`, which copies them to the ignored `public/data/`
+directory for the browser.
 
-Read 
-Completed with input: {
-  "path": "/home/tn/temp/automation/package.json"
-}
+## Refresh setlist data
 
-Read 
-Completed with input: {
-  "path": "/home/tn/temp/automation/data/README.md"
-}
+Add a setlist.fm API key to the workspace-root `.env.local` file:
 
-Read , lines 280 to 430
-Completed with input: {
-  "path": "/home/tn/temp/automation/src/main.ts",
-  "view_range": [
-    280,
-    430
-  ]
-}
-
-Read , lines 430 to 720
-Completed with input: {
-  "path": "/home/tn/temp/automation/src/main.ts",
-  "view_range": [
-    430,
-    720
-  ]
-}
-
-Read , lines 1 to 180
-Completed with input: {
-  "path": "/home/tn/temp/automation/src/style.css",
-  "view_range": [
-    1,
-    180
-  ]
-}
-
-The structure is simple enough to explain as a chain: source data → staging → app loading → rendering → styling.
-
-## Product overview
-
-This is a small, browser-based archive for Harry Styles concerts.
-
-The home page offers a random concert picker. The secondary archive lets users
-browse concerts by year, inspect setlists, and open YouTube searches.
-
-It is currently a **proof of concept**, not a customer-facing production application.
-
-## Technical structure
-
-### 1. Entry point
-
-`index.html` provides the browser document and a single mount point:
-
-```html
-<div id="app"></div>
+```text
+SETLISTFM_API_KEY=your-key
 ```
 
-`src/main.ts` owns the application.
+Alternatively, provide `SETLISTFM_API_KEY` in the environment. Then run:
 
-`src/style.css` owns the visual design and responsive layout.
+```sh
+node scripts/fetch-setlists.mjs
+node scripts/build-media-discovery.mjs
+```
 
-This is intentionally lightweight: it does not use React, Vue, or another UI framework.
+The first command fetches all pages from the setlist.fm artist-setlists API.
+It writes the dataset only when the number of fetched records matches the API's
+reported total. The second command builds one YouTube search per named,
+non-tape song performance, using the query format
+`Harry Styles {song name} {city} {year}`.
 
----
+Requests are paginated and spaced 550 ms apart. The setlist collector retries
+rate-limit and server errors up to three times. API keys in `.env.local` are
+excluded by `.gitignore`.
 
-## 2. Data sources
+The raw dataset preserves setlist.fm fields such as encore boundaries, cover
+credits, song notes, source URLs, and setlist/version IDs. Review the
+[setlist.fm API terms](https://www.setlist.fm/help/api-terms) before publishing
+or using the data commercially.
 
-There are three datasets:
+## Optional YouTube candidate collection
 
-- Setlists
-- Media discovery links
+The YouTube collector searches for candidate videos using YouTube Data API v3.
+Add a restricted API key to `.env.youtube.local`:
 
-They live in `data/`, for example:
+```text
+YOUTUBE_API_KEY=your-key
+```
 
-- `harry-styles-setlists.json`
-- `harry-styles-media-discovery.json`
+Or provide `YOUTUBE_API_KEY` in the environment. First preview pending work
+without reading the key or sending API requests:
 
-Think of them as:
+```sh
+node scripts/fetch-youtube-candidates.mjs --dry-run
+```
 
-| Dataset | Purpose |
-|---|---|
-| Setlists | Concert dates, venues, cities, tours, and songs |
-| Discovery | Generated YouTube searches for individual song performances |
+Run the collector with:
 
-The scripts in `scripts/` collect or prepare this data.
+```sh
+node scripts/fetch-youtube-candidates.mjs
+```
 
-At build or development startup, `package.json` uses `stage-ui-data.mjs` to copy the JSON files into `public/data`, where the browser can load them.
+It saves progress to `data/harry-styles-youtube-candidates.json` and resumes
+unfinished searches on later runs. It limits itself to 90 search calls per
+Pacific Time day; `--limit=N` can lower the number used in one run. Results
+contain candidate metadata and links only. The script does not download video
+streams, and candidates must be checked before being described as verified
+concert footage.
 
----
+## Development
 
-## 3. Application flow
+Requirements: Node.js and npm.
 
-The application follows one simple sequence:
+```sh
+npm run dev
+npm run build
+npm run preview
+```
 
-1. Load the setlist and YouTube discovery datasets
-2. Convert them into normalized TypeScript objects
-3. Check that the setlist count is internally consistent
-4. Render the year filters and concert list
-5. Render the selected concert’s setlist and YouTube searches
-6. Re-render when the year or selected concert changes
+- `npm run dev` stages the UI data and starts Vite.
+- `npm run build` type-checks the TypeScript, stages data, and creates the
+  production build.
+- `npm run preview` serves the production build locally.
 
-The central state is:
-
-- `concerts`: all available shows
-- `selectedId`: the currently open concert
-- `selectedYear`: the active year filter
-- `searchesByConcert`: generated searches grouped by concert
-
-There is no database or server-side application state. The browser holds everything in memory.
-
----
-
-## 4. UI structure
-
-The home page keeps the main action focused:
-
-- One button picks a random concert and opens it in the full archive.
-- A secondary link opens the archive directly.
-
-The secondary archive page contains:
-
-- A year-filter and concert list panel
-- A selected-concert detail panel and setlist
-- Per-song YouTube search links
-
----
-
-## 5. Rendering model
-
-`src/main.ts` creates and updates HTML dynamically with the browser DOM.
-
-Some important rendering functions are:
-
-- `getFilteredConcerts`: applies the selected year
-- `renderYearFilters`: creates year buttons and counts
-- `renderList`: creates the left-side concert list
-- `renderSetlist`: creates set sections and songs
-- `renderDetail`: creates the concert header and content
-- `render`: coordinates a full UI refresh
-
-When a user selects another year or concert, the app updates the relevant page areas rather than navigating to another page.
-
----
-
-## 6. Styling
-
-`src/style.css` is responsible for:
-
-- Typography
-- Colors
-- Page spacing
-- Desktop and mobile layouts
-- Concert cards
-- Setlist rows
-- Responsive behavior
-
-The layout uses CSS Grid for the main two-panel workspace and CSS media queries to stack it on smaller screens.
-
----
-
-## 7. Build process
-
-Vite is the development server and production bundler.
-
-The key commands are:
-
-- `npm run dev`: stage data and start the local app
-- `npm run build`: type-check, stage data, and create a production build
-- `npm run preview`: preview the built app
-
-The main PM takeaway is that this is a **small, data-rich interface prototype with no backend**:
-
-- Data is collected through scripts
-- Data is stored as JSON
-- The browser loads and renders that data
-- Styling remains separate
-- UI experiments persist locally
-- External media remains hosted on the original platforms
+The browser app is implemented in `src/main.ts` and styled in
+`src/style.css`. `index.html` is the single-page entry point. Concert and
+YouTube discovery data is parsed and validated in the browser; app state is
+kept in memory.

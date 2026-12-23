@@ -27,7 +27,6 @@ async function main() {
   const concerts = source.setlists.map((setlist) => {
     const venue = setlist.venue?.name ?? "";
     const city = setlist.venue?.city?.name ?? "";
-    const state = setlist.venue?.city?.state ?? "";
     const country = setlist.venue?.city?.country?.name ?? "";
     const rawSets = Array.isArray(setlist.sets?.set) ? setlist.sets.set : [];
     const performanceSearches = rawSets.flatMap((set, setIndex) => {
@@ -44,7 +43,6 @@ async function main() {
         const songName = song.name.trim();
         const query = buildYouTubeSearchQuery(
           songName,
-          venue,
           city,
           setlist.eventDate ?? "",
         );
@@ -118,7 +116,7 @@ async function main() {
         0,
       ),
     },
-    note: "Each YouTube link searches 'harry styles live', followed by one song, city, venue, and date. Search links are discovery shortcuts, not verified media records or permission to reuse results.",
+    note: "Each YouTube link searches 'Harry Styles', followed by one song, city, and year. Search links are discovery shortcuts, not verified media records or permission to reuse results.",
     concerts,
   };
   const temporaryPath = `${outputPath}.tmp`;

@@ -157,13 +157,16 @@ p {
 
 .workspace {
   display: grid;
-  min-height: 620px;
+  min-height: max(620px, calc(100dvh - 120px));
   grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1.28fr);
   border: 1px solid var(--line);
   background: var(--paper);
 }
 
 .browse-panel {
+  display: flex;
+  max-height: calc(100dvh - 60px);
+  flex-direction: column;
   min-width: 0;
   padding: 20px;
   border-right: 1px solid var(--line);
@@ -262,7 +265,8 @@ p {
 }
 
 .concert-list {
-  max-height: 510px;
+  flex: 1 1 auto;
+  min-height: 0;
   margin-top: 14px;
   overflow: auto;
   border-top: 1px solid var(--line);
@@ -504,6 +508,7 @@ p {
 @media (max-width: 780px) {
   .workspace {
     grid-template-columns: 1fr;
+    min-height: 0;
   }
 
   .browse-panel {
@@ -512,7 +517,7 @@ p {
   }
 
   .concert-list {
-    max-height: 320px;
+    max-height: none;
   }
 }
 
@@ -537,6 +542,7 @@ p {
 
   .browse-panel {
     padding: 15px;
+    max-height: calc(100dvh - 54px);
   }
 
   .year-chip {

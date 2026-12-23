@@ -241,7 +241,7 @@ if (!app) throw new Error("App root element was not found.");
 
 app.innerHTML = `
   <header class="topbar">
-    <a class="brand" href="./" aria-label="Back to random concert picker">HS <span>/</span> LIVE</a>
+    <a class="brand" href="./" aria-label="Harry Styles concert archive home">HS <span>/</span> LIVE</a>
   </header>
   <main class="page">
     <section class="workspace" aria-label="Concert archive">
