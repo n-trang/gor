@@ -245,42 +245,28 @@ const isArchivePage = window.location.pathname.endsWith("/archive.html");
 
 app.innerHTML = isArchivePage
   ? `
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="Gorillaz concert archive home">GZ <span>/</span> LIVE</a>
-    <a class="archive-back-link" href="./">Concert explorer</a>
-  </header>
   <main class="page archive-page">
     <section aria-labelledby="archive-title">
       <header class="archive-heading">
-        <p class="eyebrow">Gorillaz live archive</p>
-        <h1 id="archive-title">All past concerts</h1>
-        <p>Browse the complete setlist.fm concert archive, newest first.</p>
+        <h1 id="archive-title">GORILLAZ CONCERT ARCHIVE</h1>
+        <a class="button archive-home-button" href="./" aria-label="Back to home">←</a>
       </header>
-      <div class="panel-heading">
-        <h2>Concerts</h2>
-        <span class="result-count" id="result-count"></span>
-      </div>
-      <div class="concert-list archive-years" id="concert-list"></div>
+      <div class="concert-list archive-tours" id="concert-list"></div>
     </section>
   </main>
   <footer class="footer">
-    <span>Setlist records are sourced from setlist.fm.</span>
-    <span>YouTube searches open on YouTube.</span>
+    <span>Huge thanks to the awesome fanbase, and Mr. AI. Made by <a href="https://n-trang.github.io/">ndtt</a>.</span>
   </footer>
 `
   : `
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="Gorillaz concert archive home">GZ <span>/</span> LIVE</a>
-  </header>
   <main class="page">
     <section class="workspace" aria-label="Concert archive">
       <section class="browse-panel" aria-label="Choose a concert">
         <div class="picker-title">
-          <h2>PICK A YEAR (and you'll go to a random concert)</h2>
-          <span>(Or browse the <a class="text-link" href="./archive.html">full archive</a>)</span>
+          <h2><span class="picker-title-main">PICK A <span class="picker-title-emphasis">GORILLAZ</span> YEAR</span> <span class="picker-title-note">(and it'll take you to a <em>random</em> concert)</span></h2>
+          <span>Or browse the full archive <a class="text-link" href="./archive.html">here</a></span>
         </div>
         <div class="year-filters" id="year-filters" role="group" aria-label="Filter concerts by year"></div>
-        <p id="random-status" class="random-status" role="status" aria-live="polite"></p>
       </section>
       <section class="detail-panel" id="concert-detail" aria-live="polite">
         <p class="loading">Loading concert details…</p>
@@ -288,16 +274,13 @@ app.innerHTML = isArchivePage
     </section>
   </main>
   <footer class="footer">
-    <span>Setlist records are sourced from setlist.fm.</span>
-    <span>YouTube searches open on YouTube.</span>
+    <span>Huge thanks to the awesome fanbase, and Mr. AI. Made by <a href="https://n-trang.github.io/">ndtt</a>.</span>
   </footer>
 `;
 
 const yearFilters = document.querySelector<HTMLDivElement>("#year-filters");
 const concertList = document.querySelector<HTMLDivElement>("#concert-list");
 const concertDetail = document.querySelector<HTMLElement>("#concert-detail");
-const resultCount = document.querySelector<HTMLSpanElement>("#result-count");
-const randomStatus = document.querySelector<HTMLParagraphElement>("#random-status");
 
 let concerts: Concert[] = [];
 let searchesByConcert = new Map<string, SearchLinks>();
@@ -371,9 +354,6 @@ function createConcertRow(concert: Concert) {
 }
 
 function renderList(filtered: Concert[]) {
-  if (resultCount) {
-    resultCount.textContent = `${filtered.length} ${isArchivePage ? "shown" : "available"}`;
-  }
   if (!concertList) return;
   concertList.replaceChildren();
 
@@ -387,48 +367,43 @@ function renderList(filtered: Concert[]) {
     return;
   }
 
-  const concertsByYear = new Map<string, Concert[]>();
+  const concertsByTour = new Map<string, Concert[]>();
   for (const concert of filtered) {
-    const year = /-(\d{4})$/.exec(concert.eventDate)?.[1] ?? "Unknown year";
-    const yearConcerts = concertsByYear.get(year) ?? [];
-    yearConcerts.push(concert);
-    concertsByYear.set(year, yearConcerts);
+    const tour = concert.tour || "Tour not listed";
+    const tourConcerts = concertsByTour.get(tour) ?? [];
+    tourConcerts.push(concert);
+    concertsByTour.set(tour, tourConcerts);
   }
 
-  for (const [year, yearConcerts] of concertsByYear) {
-    const section = element("section", "archive-year-group");
-    const heading = element("h2", "archive-year-heading", year);
-    heading.id = `archive-year-${year.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+  let tourIndex = 0;
+  const tourGroups = [...concertsByTour].sort(
+    ([tourA], [tourB]) =>
+      Number(tourA === "Tour not listed") - Number(tourB === "Tour not listed"),
+  );
+  for (const [tour, tourConcerts] of tourGroups) {
+    const section = element("section", "archive-tour-group");
+    const heading = element("h2", "archive-tour-heading", tour);
+    heading.id = `archive-tour-${tourIndex++}`;
     heading.append(
       element(
         "span",
-        "archive-year-count",
-        `${yearConcerts.length} ${yearConcerts.length === 1 ? "concert" : "concerts"}`,
+        "archive-tour-count",
+        `${tourConcerts.length} ${tourConcerts.length === 1 ? "concert" : "concerts"}`,
       ),
     );
     section.setAttribute("aria-labelledby", heading.id);
 
-    const yearList = element("div", "archive-year-list");
-    yearList.setAttribute("role", "list");
-    yearList.setAttribute("aria-label", `${year} concerts`);
-    yearList.append(...yearConcerts.map(createConcertRow));
-    section.append(heading, yearList);
+    const tourList = element("div", "archive-tour-list");
+    tourList.setAttribute("role", "list");
+    tourList.setAttribute("aria-label", `${tour} concerts`);
+    tourList.append(...tourConcerts.map(createConcertRow));
+    section.append(heading, tourList);
     concertList.append(section);
   }
 }
 
 function renderSetlist(concert: Concert, searchLinks: SearchLinks | undefined) {
   const section = element("section", "setlist-section");
-  const heading = element("div", "section-label");
-  heading.append(
-    element("h3", "", "Setlist"),
-    element(
-      "span",
-      "song-total",
-      `${concert.sets.reduce((sum, set) => sum + set.songs.length, 0)} songs`,
-    ),
-  );
-  section.append(heading);
 
   if (concert.sets.length === 0) {
     section.append(element("p", "empty-message", "No setlist is available for this concert."));
@@ -483,27 +458,32 @@ function renderDetail(concert: Concert | undefined) {
   }
 
   const header = element("header", "detail-header");
-  header.append(
-    element("p", "eyebrow", [concert.tour, formatDate(concert.eventDate)].filter(Boolean).join(" · ")),
-    element("h2", "", concert.venue || "Venue not listed"),
-    element(
-      "p",
-      "detail-location",
-      [concert.city, concert.state, concert.country].filter(Boolean).join(", "),
-    ),
-  );
-
-  const sourceRow = element("div", "source-row");
-  const source = externalLink("Setlist.fm source ↗", concert.url);
-  if (source) sourceRow.append(source);
-  sourceRow.append(
+  const songCount = concert.sets.reduce((sum, set) => sum + set.songs.length, 0);
+  const eyebrow = element("p", "eyebrow");
+  eyebrow.append(
     element(
       "span",
-      "record-id",
-      `ID ${concert.id}${concert.versionId ? ` · Version ${concert.versionId}` : ""}`,
+      "",
+      [concert.tour, formatDate(concert.eventDate)].filter(Boolean).join(" · "),
     ),
+    element("span", "song-total", `${songCount} songs`),
   );
-  header.append(sourceRow);
+  const detailMeta = element("div", "detail-meta");
+  const location = element(
+    "p",
+    "detail-location",
+    [concert.city, concert.state, concert.country].filter(Boolean).join(", "),
+  );
+  const source = externalLink("Source ↗", concert.url);
+  detailMeta.append(location);
+  if (source) detailMeta.append(source);
+
+  header.append(
+    eyebrow,
+    element("h2", "", concert.venue || "Venue not listed"),
+    detailMeta,
+  );
+
   concertDetail.append(
     header,
     renderSetlist(concert, searchesByConcert.get(concert.id)),
@@ -529,9 +509,6 @@ function pickRandomConcert() {
   const concert = candidates[Math.floor(Math.random() * candidates.length)];
   if (!concert) return;
   selectedId = concert.id;
-  if (randomStatus) {
-    randomStatus.textContent = `Random pick: ${formatDate(concert.eventDate)} — ${concert.venue || "venue not listed"}.`;
-  }
   render();
   concertDetail?.scrollIntoView({ block: "start" });
 }
