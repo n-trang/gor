@@ -3,21 +3,23 @@
 A lightweight browser app for browsing Gorillaz concert setlists. It uses
 static JSON data and has no application backend.
 
-The starter data files are empty until you run the setlist fetch and media
-discovery scripts.
+The app displays the static data snapshot in these files. Refresh it by running
+the setlist fetch and media discovery scripts below.
 
 ## What the UI does
 
-The home page displays concerts sorted newest first. Users can:
+The home page lets users pick a random concert by year. The full archive page
+lists concerts newest first, grouped by year. Users can:
 
-- Filter the list by year.
+- Choose a year to randomly select one of its concerts.
+- Browse all past concerts, grouped by year, on the full archive page.
 - Select a concert to inspect its venue, date, tour, source, and setlist.
 - Open a YouTube search for an eligible song performance.
-- Pick a random concert from the currently displayed results.
 
-The random picker selects from the active year filter. Tape tracks and unnamed
-songs do not get YouTube search links. Search links are discovery shortcuts;
-they are not verified recordings or permission to reuse media.
+Selecting a year automatically picks a random concert from that year's results.
+Tape tracks and unnamed songs do not get YouTube search links. Search links are
+discovery shortcuts; they are not verified recordings or permission to reuse
+media.
 
 ## Data files
 

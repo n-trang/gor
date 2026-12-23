@@ -157,36 +157,50 @@ p {
 
 .workspace {
   display: grid;
-  min-height: max(620px, calc(100dvh - 120px));
-  grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1.28fr);
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr);
   border: 1px solid var(--line);
   background: var(--paper);
 }
 
 .browse-panel {
-  display: flex;
-  max-height: calc(100dvh - 60px);
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: 12px 18px;
   min-width: 0;
-  padding: 20px;
-  border-right: 1px solid var(--line);
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--line);
 }
 
 .panel-heading {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
-  margin-bottom: 18px;
+  gap: 12px;
+  margin-bottom: 0;
 }
 
-.panel-heading .eyebrow {
-  margin-bottom: 5px;
-}
-
-.panel-heading h2 {
+.panel-heading h2,
+.picker-title h2 {
   margin: 0;
   font-size: 22px;
   letter-spacing: -0.04em;
+}
+
+.picker-title h2 {
+  color: var(--primary-dark);
+}
+
+.picker-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.picker-title > span {
+  font-size: 11px;
 }
 
 .result-count {
@@ -195,17 +209,13 @@ p {
   font-size: 10px;
 }
 
-.year-label {
-  display: block;
-  margin: 12px 0 6px;
-  color: var(--muted);
-  font-size: 11px;
-}
-
 .year-filters {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+  padding: 8px;
+  border-left: 3px solid var(--accent);
+  background: var(--soft);
 }
 
 .year-chip {
@@ -221,6 +231,13 @@ p {
   color: var(--muted);
   cursor: pointer;
   font-size: 10px;
+  animation: year-chip-appear 240ms ease-out both;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms ease;
 }
 
 .year-chip:hover,
@@ -230,38 +247,40 @@ p {
   color: var(--paper);
 }
 
+.year-chip:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgb(32 49 44 / 14%);
+}
+
+.year-chip[aria-pressed="true"] {
+  box-shadow: 0 2px 6px rgb(31 64 55 / 18%);
+}
+
+@keyframes year-chip-appear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
 .year-count {
   opacity: 0.75;
   font-family: "Courier New", monospace;
   font-size: 9px;
 }
 
-.random-control {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px 10px;
-  margin-top: 12px;
-}
-
-.random-control > span,
 .random-status {
   color: var(--muted);
   font-size: 10px;
+  grid-column: 1 / -1;
+  min-height: 0;
+  margin: -4px 0 0;
 }
 
-.random-status {
-  min-height: 15px;
-  margin: 7px 0 0;
-}
-
-.random-control .button {
-  cursor: pointer;
-}
-
-.random-control .button:disabled {
-  cursor: not-allowed;
-  opacity: 0.55;
+.random-status:empty {
+  display: none;
 }
 
 .concert-list {
@@ -281,6 +300,7 @@ p {
   background: transparent;
   color: var(--ink);
   cursor: pointer;
+  text-decoration: none;
   text-align: left;
 }
 
@@ -464,6 +484,84 @@ p {
   border-color: var(--primary);
 }
 
+.archive-back-link {
+  color: var(--primary);
+  font-size: 11px;
+  text-underline-offset: 3px;
+}
+
+.archive-page {
+  padding: 38px 0;
+}
+
+.archive-heading {
+  margin-bottom: 30px;
+}
+
+.archive-heading h1 {
+  margin: 0 0 8px;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.archive-heading > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.archive-page .panel-heading h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.archive-page .concert-list {
+  margin-top: 8px;
+  overflow: visible;
+  border-top: 0;
+}
+
+.archive-year-group + .archive-year-group {
+  margin-top: 32px;
+}
+
+.archive-year-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  padding: 0 9px 9px;
+  border-bottom: 1px solid var(--line);
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.archive-year-count {
+  color: var(--muted);
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+}
+
+.archive-year-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 10px;
+  padding-top: 10px;
+}
+
+.archive-year-list .concert-row {
+  padding: 12px;
+  border: 1px solid var(--line);
+}
+
+.archive-year-list .concert-row:hover {
+  border-color: var(--primary);
+}
+
 .empty-message,
 .loading {
   margin: 12px 0 0;
@@ -508,12 +606,11 @@ p {
 @media (max-width: 780px) {
   .workspace {
     grid-template-columns: 1fr;
-    min-height: 0;
   }
 
   .browse-panel {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
   }
 
   .concert-list {
@@ -542,7 +639,6 @@ p {
 
   .browse-panel {
     padding: 15px;
-    max-height: calc(100dvh - 54px);
   }
 
   .year-chip {
@@ -556,5 +652,12 @@ p {
   .footer {
     flex-direction: column;
     padding-bottom: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .year-chip {
+    animation: none;
+    transition: none;
   }
 }

@@ -9,7 +9,7 @@
     "endpoint": "https://api.setlist.fm/rest/1.0/artist/e21857d5-3256-4547-afb3-4b6ded592596/setlists",
     "termsUrl": "https://www.setlist.fm/help/api-terms"
   },
-  "fetchedAt": "2026-12-23T05:30:17.181Z",
+  "fetchedAt": "2026-12-23T07:04:30.149Z",
   "total": 352,
   "itemsPerPage": 20,
   "setlists": [
