@@ -263,10 +263,10 @@ app.innerHTML = isArchivePage
     <section class="workspace" aria-label="Concert archive">
       <section class="browse-panel" aria-label="Choose a concert">
         <div class="picker-title">
-          <h2><span class="picker-title-main">PICK A <span class="picker-title-emphasis">GORILLAZ</span> YEAR</span> <span class="picker-title-note">(and it'll take you to a <em>random</em> concert)</span></h2>
+          <h2><span class="picker-title-main">PICK A <span class="picker-title-emphasis">GORILLAZ</span> TOUR</span> <span class="picker-title-note">(and it'll take you to a <em>random</em> concert)</span></h2>
           <span>Or browse the full archive <a class="text-link" href="./archive.html">here</a></span>
         </div>
-        <div class="year-filters" id="year-filters" role="group" aria-label="Filter concerts by year"></div>
+        <div class="year-filters" id="year-filters" role="group" aria-label="Filter concerts by tour"></div>
       </section>
       <section class="detail-panel" id="concert-detail" aria-live="polite">
         <p class="loading">Loading concert details…</p>
@@ -274,59 +274,69 @@ app.innerHTML = isArchivePage
     </section>
   </main>
   <footer class="footer">
-    <span>Huge thanks to the awesome fanbase! Made by <a href="https://n-trang.github.io/">ndtt</a> and Mr.AI.</span>
+    <span>Huge thanks to the awesome fanbase! Made by  Mr.AI and <a href="https://n-trang.github.io/">ndtt</a> :)</span>
   </footer>
 `;
 
-const yearFilters = document.querySelector<HTMLDivElement>("#year-filters");
+const tourFilters = document.querySelector<HTMLDivElement>("#year-filters");
 const concertList = document.querySelector<HTMLDivElement>("#concert-list");
 const concertDetail = document.querySelector<HTMLElement>("#concert-detail");
 
 let concerts: Concert[] = [];
 let searchesByConcert = new Map<string, SearchLinks>();
 let selectedId = "";
-let selectedYear = "all";
+let selectedTour = "all";
 let apiTotal = 0;
 
 function getFilteredConcerts(): Concert[] {
   return concerts.filter((concert) => {
-    const matchesYear =
-      selectedYear === "all" || concert.eventDate.endsWith(`-${selectedYear}`);
-    return matchesYear;
+    const tour = concert.tour || "Tour not listed";
+    return selectedTour === "all" || tour === selectedTour;
   });
 }
 
-function renderYearFilters() {
-  if (!yearFilters) return;
+function renderTourFilters() {
+  if (!tourFilters) return;
   const counts = new Map<string, number>();
+  const latestYearByTour = new Map<string, number>();
   for (const concert of concerts) {
-    const year = concert.eventDate.slice(-4);
-    if (/^\d{4}$/.test(year)) counts.set(year, (counts.get(year) ?? 0) + 1);
+    const tour = concert.tour;
+    if (!tour) continue;
+    counts.set(tour, (counts.get(tour) ?? 0) + 1);
+    const yearMatch = /-(\d{4})$/.exec(concert.eventDate);
+    if (yearMatch) {
+      const year = Number(yearMatch[1]);
+      latestYearByTour.set(tour, Math.max(latestYearByTour.get(tour) ?? year, year));
+    }
   }
 
-  yearFilters.replaceChildren();
+  tourFilters.replaceChildren();
   const options = [
-    { year: "all", count: concerts.length },
+    { tour: "all", count: concerts.length },
     ...[...counts.entries()]
-      .sort(([yearA], [yearB]) => Number(yearB) - Number(yearA))
-      .map(([year, count]) => ({ year, count })),
+      .sort(
+        ([tourA], [tourB]) =>
+          (latestYearByTour.get(tourB) ?? 0) - (latestYearByTour.get(tourA) ?? 0) ||
+          tourA.localeCompare(tourB),
+      )
+      .map(([tour, count]) => ({ tour, count })),
   ];
 
   for (const [index, option] of options.entries()) {
     const button = element("button", "year-chip");
     button.type = "button";
-    button.dataset.year = option.year;
+    button.dataset.tour = option.tour;
     button.style.animationDelay = `${Math.min(index * 24, 312)}ms`;
-    button.setAttribute("aria-pressed", String(selectedYear === option.year));
+    button.setAttribute("aria-pressed", String(selectedTour === option.tour));
     button.append(
-      element("span", "year-value", option.year === "all" ? "All" : option.year),
+      element("span", "year-value", option.tour === "all" ? "Any 🙈" : option.tour),
       element("small", "year-count", String(option.count)),
     );
     button.addEventListener("click", () => {
-      selectedYear = option.year;
+      selectedTour = option.tour;
       pickRandomConcert();
     });
-    yearFilters.append(button);
+    tourFilters.append(button);
   }
 }
 
@@ -378,7 +388,8 @@ function renderList(filtered: Concert[]) {
   let tourIndex = 0;
   const tourGroups = [...concertsByTour].sort(
     ([tourA], [tourB]) =>
-      Number(tourA === "Tour not listed") - Number(tourB === "Tour not listed"),
+      Number(tourA === "Tour not listed") - Number(tourB === "Tour not listed") ||
+      tourA.localeCompare(tourB),
   );
   for (const [tour, tourConcerts] of tourGroups) {
     const section = element("section", "archive-tour-group");
@@ -492,8 +503,8 @@ function renderDetail(concert: Concert | undefined) {
 
 function render() {
   const filtered = getFilteredConcerts();
-  yearFilters?.querySelectorAll<HTMLButtonElement>(".year-chip").forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.dataset.year === selectedYear));
+  tourFilters?.querySelectorAll<HTMLButtonElement>(".year-chip").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.tour === selectedTour));
   });
   if (!filtered.some((concert) => concert.id === selectedId)) {
     selectedId = filtered[0]?.id ?? "";
@@ -544,7 +555,7 @@ async function main() {
     new URLSearchParams(window.location.search).get("concertId") ??
     concerts[0]?.id ??
     "";
-  renderYearFilters();
+  renderTourFilters();
   render();
 }
 
