@@ -1,18 +1,13 @@
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { archiveConfig } from "./archive-config.mjs";
 
-const artist = {
-  name: "Gorillaz",
-  mbid: "e21857d5-3256-4547-afb3-4b6ded592596",
-};
+const artist = archiveConfig.artist;
 const endpoint = `https://api.setlist.fm/rest/1.0/artist/${artist.mbid}/setlists`;
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const envPath = resolve(projectRoot, ".env.local");
-const outputPath = resolve(
-  projectRoot,
-  "data/gorillaz-setlists.json",
-);
+const outputPath = resolve(projectRoot, "data/setlists.json");
 
 const delay = (milliseconds) =>
   new Promise((resolveDelay) => setTimeout(resolveDelay, milliseconds));

@@ -1,83 +1,127 @@
 # Artist Concert Archive
 
-A lightweight browser app for browsing an artist's concert setlists. It uses
-static JSON data and has no application backend. Each person can fork the
-project, configure it for one artist, and deploy their own copy.
+A static, browser-based archive for concert setlists. Fork this project to
+create an archive for an artist: configure the artist once, fetch the
+setlists, generate song-level YouTube search links, and deploy the site.
+The app has no application backend.
 
-## Run locally
+## Quick start
 
-Requirements: Node.js and npm.
+Requirements: Node.js 20 or newer and npm.
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-To make a production build and preview it locally:
+The starter includes Gorillaz data, so it displays immediately. To use another
+artist, follow [Configure an artist](#configure-an-artist) and replace the
+bundled data before running the app.
+
+## Configure an artist
+
+Edit [`archive.config.json`](./archive.config.json):
+
+```json
+{
+  "artist": {
+    "name": "Artist Name",
+    "mbid": "00000000-0000-0000-0000-000000000000"
+  }
+}
+```
+
+- `name` is displayed in page headings and included in generated YouTube
+  searches.
+- `mbid` is the artist's MusicBrainz Identifier used by setlist.fm. Find it on
+  the artist's setlist.fm page and confirm it identifies the intended artist.
+
+Add a setlist.fm API key to `.env.local` in the repository root, or set
+`SETLISTFM_API_KEY` in your shell:
+
+```text
+SETLISTFM_API_KEY=your-key
+```
+
+Then fetch that artist's setlists and generate search links:
 
 ```sh
+node scripts/fetch-setlists.mjs
+node scripts/build-media-discovery.mjs
+```
+
+The first script writes `data/setlists.json` only if all records reported by
+the API were fetched successfully. The second writes
+`data/media-discovery.json`, with a YouTube search link for each named,
+non-tape song performance. Search queries use this format:
+`{artist} {song name} {city} {year} (Live)`.
+
+The included starter data belongs to Gorillaz. When configuring a different
+artist, fetch and regenerate both files before running or building the site;
+otherwise the app will continue to show the bundled Gorillaz data.
+If you previously used the optional YouTube candidate collector, archive or
+remove `data/youtube-candidates.json` before running it for another artist so
+results from the previous artist are not mixed into its progress file.
+
+## Run and build
+
+```sh
+npm run dev
 npm run build
 npm run preview
 ```
 
-## Current artist: Gorillaz
+`npm run build` type-checks the app, copies the two JSON data files from
+`data/` to `public/data/`, and builds the static site into `dist/`. `public/data/`
+is generated and ignored by Git.
 
-The project is configured for Gorillaz. The starter dataset is empty; fetch
-the artist's setlists before exploring or publishing the archive.
+## Optional: YouTube candidate collection
 
-To configure a different artist, fork or clone the repository and update the
-artist-specific values below:
+The optional collector queries YouTube Data API v3 for candidate videos. It
+does not download media, and results are unverified until reviewed.
 
-1. **Find the artist's setlist.fm MBID.** Confirm it identifies the correct
-   artist, not another artist with a similar name.
-2. **Configure setlist collection** in `scripts/fetch-setlists.mjs`. Replace
-   the artist name and MBID in the `artist` object. Keep the output path
-   `data/gorillaz-setlists.json` unchanged unless you also update every
-   reference to that file in the project.
-3. **Configure YouTube searches** in `scripts/youtube-search-query.mjs`.
-   Replace the `Gorillaz` search prefix and update the template to match your
-   artist. For example:
-
-   ```text
-   Artist Name {song name} {city name} {year}
-   ```
-
-   Update the matching note in `scripts/build-media-discovery.mjs` as well.
-4. **Update the visible branding** in `index.html` (page title and description)
-   and `src/main.ts` (the brand initials and accessible label). You can also
-   rename the `name` in `package.json`; that is optional and does not change
-   what appears in the browser.
-5. **Add your setlist.fm API key** to the ignored `.env.local` file in the
-   project root:
-
-   ```text
-   SETLISTFM_API_KEY=your-key
-   ```
-
-   Alternatively, set `SETLISTFM_API_KEY` in your shell environment. Never
-   commit or publish the key.
-6. **Fetch data and generate searches:**
+1. Create a Google API key with YouTube Data API v3 enabled. Restrict the key
+   appropriately.
+2. Put it in `.env.youtube.local` or set `YOUTUBE_API_KEY` in the environment.
+3. Preview work without reading the key or sending API requests:
 
    ```sh
-   node scripts/fetch-setlists.mjs
-   node scripts/build-media-discovery.mjs
-   npm run dev
+   node scripts/fetch-youtube-candidates.mjs --dry-run
    ```
 
-   Check the artist name and a few concerts, setlists, and generated YouTube
-   searches in the app. Build the production site with `npm run build`; the
-   deployable static site is written to `dist/`.
+4. Run searches:
 
-The app and scripts load the setlist and discovery files by their current
-Gorillaz filenames. If you choose new filenames, update the paths together
-in `scripts/build-media-discovery.mjs`, `scripts/stage-ui-data.mjs`,
-`src/main.ts`, and `scripts/fetch-youtube-candidates.mjs` (the last is optional).
-The optional YouTube candidate collector also uses artist-specific output
-filenames; it is not required to run the archive.
+   ```sh
+   node scripts/fetch-youtube-candidates.mjs
+   ```
 
-Before publishing this repository as a reusable template, add a license that
-states how others may use the code; public visibility alone does not grant
-reuse permission. Review the [setlist.fm API terms](https://www.setlist.fm/help/api-terms)
-before publishing setlist data, since code and data may have different terms.
-YouTube search links are discovery shortcuts, not verified recordings or
-permission to reuse media.
+Progress is saved in `data/youtube-candidates.json`; searches can resume on a
+later run. The collector permits at most 90 searches per Pacific Time day, and
+`--limit=N` lowers the number used in one run.
+
+## Deploy
+
+The included GitHub Actions workflow builds and deploys `dist/` to GitHub
+Pages when changes are pushed to `master`. If your default branch has another
+name, update `.github/workflows/deploy.yml`. Enable GitHub Pages with GitHub
+Actions as the deployment source in the repository settings.
+
+The browser app is implemented in [`src/main.ts`](./src/main.ts) and styled in
+[`src/style.css`](./src/style.css). Data collection and staging scripts are in
+[`scripts/`](./scripts/).
+
+## Data, terms, and license
+
+The code is licensed under MIT; see [`LICENSE`](./LICENSE). That license does
+not grant rights to artist names, trademarks, setlist data, or media.
+
+The bundled Gorillaz setlist data was obtained from the setlist.fm API. Review
+the [setlist.fm API terms](https://www.setlist.fm/help/api-terms) before
+redistributing, republishing, or using setlist data commercially. Data and
+code may have different terms. YouTube search links are discovery shortcuts,
+not verified recordings or permission to reuse search results. See
+[`data/README.md`](./data/README.md) for the dataset files and their sources.
+
+Before publishing a fork, review the data terms, set the artist configuration,
+replace the bundled setlist and discovery data, and update the site attribution
+in the page templates in `src/main.ts`.

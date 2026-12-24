@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T09:08:55.540Z",
+  "generatedAt": "2026-12-24T05:58:49.241Z",
   "source": {
-    "file": "gorillaz-setlists.json",
+    "file": "setlists.json",
     "totalConcerts": 352,
     "youtubeQueryTemplate": "Gorillaz {song name} {city name} {year} (Live)",
     "totalSongPerformances": 7377,

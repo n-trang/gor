@@ -1,15 +1,14 @@
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
 import {
   buildYouTubeSearchQuery,
   YOUTUBE_SEARCH_QUERY_TEMPLATE,
 } from "./youtube-search-query.mjs";
+import { assertSetlistArtist, projectRoot } from "./archive-config.mjs";
 
-const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const keyPath = resolve(projectRoot, ".env.youtube.local");
-const sourcePath = resolve(projectRoot, "data/gorillaz-setlists.json");
-const outputPath = resolve(projectRoot, "data/gorillaz-youtube-candidates.json");
+const sourcePath = resolve(projectRoot, "data/setlists.json");
+const outputPath = resolve(projectRoot, "data/youtube-candidates.json");
 const dailySearchLimit = 90;
 
 const delay = (milliseconds) =>
@@ -204,6 +203,7 @@ async function main() {
   if (!Array.isArray(source?.setlists) || source.setlists.length !== source.total) {
     throw new Error("The setlist dataset is missing or incomplete.");
   }
+  assertSetlistArtist(source);
 
   const performances = buildPerformances(source.setlists);
   const existing = await readJson(outputPath, null);
@@ -224,7 +224,7 @@ async function main() {
       searchType: "song_performance",
       youtubeQueryTemplate: YOUTUBE_SEARCH_QUERY_TEMPLATE,
       source: {
-        file: "gorillaz-setlists.json",
+        file: "setlists.json",
         totalConcerts: source.total,
         totalSongPerformances: performances.length,
       },

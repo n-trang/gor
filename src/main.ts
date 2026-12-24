@@ -1,4 +1,5 @@
 import "./style.css";
+import archiveConfig from "../archive.config.json";
 
 type JsonRecord = Record<string, unknown>;
 
@@ -139,6 +140,19 @@ function element<K extends keyof HTMLElementTagNameMap>(
   return node;
 }
 
+function escapeHtml(value: string): string {
+  return value.replace(/[&<>"']/g, (character) => {
+    const entities: Record<string, string> = {
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;",
+    };
+    return entities[character] ?? character;
+  });
+}
+
 function externalLink(label: string, value: string, className = "text-link") {
   const href = safeExternalUrl(value);
   if (!href) return null;
@@ -205,6 +219,14 @@ function validateSetlistData(value: unknown) {
   ) {
     throw new Error("The setlist data has an unexpected format.");
   }
+  if (
+    stringValue(asRecord(root.artist)?.mbid).toLowerCase() !==
+    archiveConfig.artist.mbid.toLowerCase()
+  ) {
+    throw new Error(
+      "The loaded setlist data is for a different artist. Fetch the artist configured in archive.config.json.",
+    );
+  }
 
   const concerts = root.setlists.map(normalizeConcert).sort((a, b) => {
     return dateSortKey(b.eventDate) - dateSortKey(a.eventDate);
@@ -242,20 +264,22 @@ const app = document.querySelector<HTMLDivElement>("#app");
 if (!app) throw new Error("App root element was not found.");
 
 const isArchivePage = window.location.pathname.endsWith("/archive.html");
+const artistName = archiveConfig.artist.name;
+const artistHeading = escapeHtml(artistName.toLocaleUpperCase());
 
 app.innerHTML = isArchivePage
   ? `
   <main class="page archive-page">
     <section aria-labelledby="archive-title">
       <header class="archive-heading">
-        <h1 id="archive-title">GORILLAZ CONCERT ARCHIVE</h1>
+        <h1 id="archive-title">${artistHeading} CONCERT ARCHIVE</h1>
         <a class="button archive-home-button" href="./" aria-label="Back to home">←</a>
       </header>
       <div class="concert-list archive-tours" id="concert-list"></div>
     </section>
   </main>
   <footer class="footer">
-    <span>Huge thanks to the awesome fanbase! Made by <a href="https://n-trang.github.io/">ndtt</a> and Mr.AI :)</span>
+    <span>Huge thanks to the awesome fanbase! Made by  Mr.AI and <a href="https://n-trang.github.io/">ndtt</a> :)</span>
   </footer>
 `
   : `
@@ -263,7 +287,7 @@ app.innerHTML = isArchivePage
     <section class="workspace" aria-label="Concert archive">
       <section class="browse-panel" aria-label="Choose a concert">
         <div class="picker-title">
-          <h2><span class="picker-title-main">PICK A <span class="picker-title-emphasis">GORILLAZ</span> TOUR</span> <span class="picker-title-note">(and it'll take you to a <em>random</em> concert)</span></h2>
+          <h2><span class="picker-title-main">PICK A <span class="picker-title-emphasis">${artistHeading}</span> TOUR</span> <span class="picker-title-note">(and it will take you to a <em>random</em> concert)</span></h2>
           <span>Or browse the full archive <a class="text-link" href="./archive.html">here</a></span>
         </div>
         <div class="year-filters" id="year-filters" role="group" aria-label="Filter concerts by tour"></div>
@@ -287,6 +311,18 @@ let searchesByConcert = new Map<string, SearchLinks>();
 let selectedId = "";
 let selectedTour = "all";
 let apiTotal = 0;
+
+document.title = isArchivePage
+  ? `All ${artistName} Concerts`
+  : `${artistName} Concert Archive`;
+const description = document.querySelector<HTMLMetaElement>(
+  'meta[name="description"]',
+);
+if (description) {
+  description.content = isArchivePage
+    ? `Browse the complete archive of ${artistName} concert setlists.`
+    : `Browse ${artistName} concert setlists and YouTube searches.`;
+}
 
 function getFilteredConcerts(): Concert[] {
   return concerts.filter((concert) => {
@@ -386,10 +422,28 @@ function renderList(filtered: Concert[]) {
   }
 
   let tourIndex = 0;
+  const latestYearByTour = new Map<string, number>();
+  for (const [tour, tourConcerts] of concertsByTour) {
+    for (const concert of tourConcerts) {
+      const yearMatch = /-(\d{4})$/.exec(concert.eventDate);
+      if (yearMatch) {
+        const year = Number(yearMatch[1]);
+        latestYearByTour.set(
+          tour,
+          Math.max(latestYearByTour.get(tour) ?? year, year),
+        );
+      }
+    }
+  }
   const tourGroups = [...concertsByTour].sort(
-    ([tourA], [tourB]) =>
-      Number(tourA === "Tour not listed") - Number(tourB === "Tour not listed") ||
-      tourA.localeCompare(tourB),
+    ([tourA], [tourB]) => {
+      if (tourA === "Tour not listed") return tourB === tourA ? 0 : 1;
+      if (tourB === "Tour not listed") return -1;
+      return (
+        (latestYearByTour.get(tourB) ?? 0) - (latestYearByTour.get(tourA) ?? 0) ||
+        tourA.localeCompare(tourB)
+      );
+    },
   );
   for (const [tour, tourConcerts] of tourGroups) {
     const section = element("section", "archive-tour-group");
@@ -539,8 +593,8 @@ function renderError(error: unknown) {
 
 async function main() {
   const [rawDataset, rawDiscovery] = await Promise.all([
-    fetchJson(`${import.meta.env.BASE_URL}data/gorillaz-setlists.json`),
-    fetchJson(`${import.meta.env.BASE_URL}data/gorillaz-media-discovery.json`),
+    fetchJson(`${import.meta.env.BASE_URL}data/setlists.json`),
+    fetchJson(`${import.meta.env.BASE_URL}data/media-discovery.json`),
   ]);
   const dataset = validateSetlistData(rawDataset);
   concerts = dataset.concerts;

@@ -1,14 +1,13 @@
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
 import {
   buildYouTubeSearchQuery,
   YOUTUBE_SEARCH_QUERY_TEMPLATE,
 } from "./youtube-search-query.mjs";
+import { assertSetlistArtist, projectRoot } from "./archive-config.mjs";
 
-const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const inputPath = resolve(projectRoot, "data/gorillaz-setlists.json");
-const outputPath = resolve(projectRoot, "data/gorillaz-media-discovery.json");
+const inputPath = resolve(projectRoot, "data/setlists.json");
+const outputPath = resolve(projectRoot, "data/media-discovery.json");
 
 function createSearchUrl(baseUrl, query, queryParam = "q") {
   const url = new URL(baseUrl);
@@ -23,6 +22,7 @@ async function main() {
       "The setlist dataset is missing or incomplete. Fetch all setlists before building media discovery links.",
     );
   }
+  assertSetlistArtist(source);
 
   const concerts = source.setlists.map((setlist) => {
     const venue = setlist.venue?.name ?? "";
@@ -80,7 +80,7 @@ async function main() {
     schemaVersion: 1,
     generatedAt: new Date().toISOString(),
     source: {
-      file: "gorillaz-setlists.json",
+      file: "setlists.json",
       totalConcerts: source.total,
       youtubeQueryTemplate: YOUTUBE_SEARCH_QUERY_TEMPLATE,
       totalSongPerformances: concerts.reduce(
@@ -116,7 +116,7 @@ async function main() {
         0,
       ),
     },
-    note: "Each YouTube link searches 'Gorillaz', followed by one song, city, year, and '(Live)'. Search links are discovery shortcuts, not verified media records or permission to reuse results.",
+    note: `Each YouTube link searches '${source.artist.name}', followed by one song, city, year, and '(Live)'. Search links are discovery shortcuts, not verified media records or permission to reuse results.`,
     concerts,
   };
   const temporaryPath = `${outputPath}.tmp`;

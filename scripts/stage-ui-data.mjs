@@ -4,8 +4,8 @@ import { resolve } from "node:path";
 const sourceDirectory = resolve("data");
 const outputDirectory = resolve("public/data");
 const files = [
-  "gorillaz-setlists.json",
-  "gorillaz-media-discovery.json",
+  "setlists.json",
+  "media-discovery.json",
 ];
 
 await mkdir(outputDirectory, { recursive: true });
